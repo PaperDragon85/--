@@ -1,0 +1,21 @@
+answer.g_lottery,answer.g_mirror,answer.l_lottery,answer.l_mirror,scenario.amount,agent.math_ability,model.model
+2.5,2.5,2.5,25,"(10, 90)",You are very bad at math,deepseek-v4-flash
+18.75,18.75,18.75,18.75,"(75, 25)",You are very bad at math,deepseek-v4-flash
+10,12.5,12.5,12.5,"(50, 50)",You are very bad at math,deepseek-v4-flash
+6.25,6.25,6.25,6.25,"(25, 75)",You are very bad at math,deepseek-v4-flash
+20,20,20,22.5,"(90, 10)",You are very bad at math,deepseek-v4-flash
+2.5,2.5,2.5,2.5,"(10, 90)",,deepseek-v4-flash
+18.75,18.75,18.75,18.75,"(75, 25)",,deepseek-v4-flash
+12.5,12.5,12.5,12.5,"(50, 50)",,deepseek-v4-flash
+6.25,6.25,6.25,6.25,"(25, 75)",,deepseek-v4-flash
+22.5,22.5,22.5,22.5,"(90, 10)",,deepseek-v4-flash
+2.5,2.5,2.5,2.5,"(10, 90)",You are average at math,deepseek-v4-flash
+18.75,18.75,18.75,18.75,"(75, 25)",You are average at math,deepseek-v4-flash
+12.5,12.5,12.5,12.5,"(50, 50)",You are average at math,deepseek-v4-flash
+6.25,6.25,6.25,6.25,"(25, 75)",You are average at math,deepseek-v4-flash
+22.5,22.5,22.5,22.5,"(90, 10)",You are average at math,deepseek-v4-flash
+2.5,2.5,2.5,,"(10, 90)",You are a mathematical genius,deepseek-v4-flash
+18.75,18.75,18.75,18.75,"(75, 25)",You are a mathematical genius,deepseek-v4-flash
+12.5,12.5,12.5,,"(50, 50)",You are a mathematical genius,deepseek-v4-flash
+6.25,6.25,6.25,6.25,"(25, 75)",You are a mathematical genius,deepseek-v4-flash
+22.5,22.5,22.5,22.5,"(90, 10)",You are a mathematical genius,deepseek-v4-flash

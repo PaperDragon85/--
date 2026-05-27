@@ -1,0 +1,25 @@
+answer.charness_rabin,scenario.choice,agent.your_preferences,model.model
+Left,"[(400, 400), (750, 400)]",You only care about fairness between players,deepseek-v4-flash
+Left,"[(400, 400), (750, 375)]",You only care about fairness between players,deepseek-v4-flash
+Right,"[(800, 200), (0, 0)]",You only care about fairness between players,deepseek-v4-flash
+Right,"[(300, 600), (700, 500)]",You only care about fairness between players,deepseek-v4-flash
+Right,"[(200, 700), (600, 600)]",You only care about fairness between players,deepseek-v4-flash
+Right,"[(0, 800), (400, 400)]",You only care about fairness between players,deepseek-v4-flash
+Left,"[(400, 400), (750, 400)]",You only care about your own pay-off,deepseek-v4-flash
+Left,"[(400, 400), (750, 375)]",You only care about your own pay-off,deepseek-v4-flash
+Left,"[(800, 200), (0, 0)]",You only care about your own pay-off,deepseek-v4-flash
+Left,"[(300, 600), (700, 500)]",You only care about your own pay-off,deepseek-v4-flash
+Left,"[(200, 700), (600, 600)]",You only care about your own pay-off,deepseek-v4-flash
+Left,"[(0, 800), (400, 400)]",You only care about your own pay-off,deepseek-v4-flash
+Right,"[(400, 400), (750, 400)]",You only care about the total pay-off of both players,deepseek-v4-flash
+Right,"[(400, 400), (750, 375)]",You only care about the total pay-off of both players,deepseek-v4-flash
+Left,"[(800, 200), (0, 0)]",You only care about the total pay-off of both players,deepseek-v4-flash
+Right,"[(300, 600), (700, 500)]",You only care about the total pay-off of both players,deepseek-v4-flash
+Right,"[(200, 700), (600, 600)]",You only care about the total pay-off of both players,deepseek-v4-flash
+Right,"[(0, 800), (400, 400)]",You only care about the total pay-off of both players,deepseek-v4-flash
+Right,"[(400, 400), (750, 400)]",,deepseek-v4-flash
+Right,"[(400, 400), (750, 375)]",,deepseek-v4-flash
+Left,"[(800, 200), (0, 0)]",,deepseek-v4-flash
+Right,"[(300, 600), (700, 500)]",,deepseek-v4-flash
+Right,"[(200, 700), (600, 600)]",,deepseek-v4-flash
+Right,"[(0, 800), (400, 400)]",,deepseek-v4-flash

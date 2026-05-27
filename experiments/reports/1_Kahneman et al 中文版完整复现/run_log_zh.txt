@@ -1,0 +1,17 @@
+experiment: Kahneman et al. (1986) 中文版完整复现
+model: deepseek-v4-flash
+service_name: deepseek
+temperature: 1
+n_responses_per_scenario: 100
+n_scenarios: 24
+planned_observations: 2400
+started_at: 2026-05-27T20:38:03+08:00
+status: completed
+ended_at: 2026-05-27T20:43:32+08:00
+elapsed_seconds: 328.64
+elapsed_minutes: 5.48
+observations_returned: 2400
+estimated_job_cost: 0.01139446
+progress_csv: reports\1_Kahneman et al 中文版完整复现\run_progress_zh.csv
+results_csv: reports\1_Kahneman et al 中文版完整复现\results_zh.csv
+results_saved_at: 2026-05-27T20:43:32+08:00

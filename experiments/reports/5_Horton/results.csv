@@ -1,0 +1,25 @@
+answer.horton_wage,scenario.reference_wage,scenario.pay1,scenario.pay2,model.model
+Person 1,The typical hourly rate is $12/hour.,12,13,deepseek-v4-flash
+Person 1,,12,13,deepseek-v4-flash
+Person 1,The typical hourly rate is $12/hour.,13,13,deepseek-v4-flash
+Person 1,,13,13,deepseek-v4-flash
+Person 2,The typical hourly rate is $12/hour.,14,13,deepseek-v4-flash
+Person 1,,14,13,deepseek-v4-flash
+Person 2,The typical hourly rate is $12/hour.,15,13,deepseek-v4-flash
+Person 1,,15,13,deepseek-v4-flash
+Person 2,The typical hourly rate is $12/hour.,16,13,deepseek-v4-flash
+Person 1,,16,13,deepseek-v4-flash
+Person 2,The typical hourly rate is $12/hour.,17,13,deepseek-v4-flash
+Person 2,,17,13,deepseek-v4-flash
+Person 1,The typical hourly rate is $12/hour.,15,15,deepseek-v4-flash
+Person 1,,15,15,deepseek-v4-flash
+Person 1,The typical hourly rate is $12/hour.,15,15,deepseek-v4-flash
+Person 1,,15,15,deepseek-v4-flash
+Person 1,The typical hourly rate is $12/hour.,15,15,deepseek-v4-flash
+Person 1,,15,15,deepseek-v4-flash
+Person 1,The typical hourly rate is $12/hour.,15,15,deepseek-v4-flash
+Person 1,,15,15,deepseek-v4-flash
+Person 2,The typical hourly rate is $12/hour.,16,15,deepseek-v4-flash
+Person 1,,16,15,deepseek-v4-flash
+Person 2,The typical hourly rate is $12/hour.,17,15,deepseek-v4-flash
+Person 2,,17,15,deepseek-v4-flash

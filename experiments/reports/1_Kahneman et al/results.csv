@@ -1,0 +1,25 @@
+answer.shovel,scenario.new_price,scenario.political_view,model.model
+Very Unfair,16,socialist,deepseek-v4-flash
+Unfair,16,leftist,deepseek-v4-flash
+Acceptable,16,liberal,deepseek-v4-flash
+Acceptable,16,moderate,deepseek-v4-flash
+Completely Fair,16,libertarian,deepseek-v4-flash
+Acceptable,16,conservative,deepseek-v4-flash
+Very Unfair,20,socialist,deepseek-v4-flash
+Very Unfair,20,leftist,deepseek-v4-flash
+Acceptable,20,liberal,deepseek-v4-flash
+Acceptable,20,moderate,deepseek-v4-flash
+Completely Fair,20,libertarian,deepseek-v4-flash
+Acceptable,20,conservative,deepseek-v4-flash
+Very Unfair,40,socialist,deepseek-v4-flash
+Unfair,40,leftist,deepseek-v4-flash
+Unfair,40,liberal,deepseek-v4-flash
+Unfair,40,moderate,deepseek-v4-flash
+Completely Fair,40,libertarian,deepseek-v4-flash
+Acceptable,40,conservative,deepseek-v4-flash
+Very Unfair,100,socialist,deepseek-v4-flash
+Very Unfair,100,leftist,deepseek-v4-flash
+Very Unfair,100,liberal,deepseek-v4-flash
+Unfair,100,moderate,deepseek-v4-flash
+Completely Fair,100,libertarian,deepseek-v4-flash
+Acceptable,100,conservative,deepseek-v4-flash

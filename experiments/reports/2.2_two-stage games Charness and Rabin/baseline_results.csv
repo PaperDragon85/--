@@ -1,0 +1,7 @@
+answer.charness_rabin_A,answer.charness_rabin_B,scenario.choice,scenario.choice_name,agent.your_preferences,model.model
+Left,Right,"((750, 0), (400, 400), (750, 400))",Barc7,,deepseek-v4-flash
+Left,Right,"((450, 900), (200, 400), (400, 400))",Berk32,,deepseek-v4-flash
+Left,Right,"((0, 800), (0, 800), (400, 400))",Berk18,,deepseek-v4-flash
+Left,Left,"((750, 0), (400, 400), (750, 375))",Berk21,,deepseek-v4-flash
+Left,Right,"((800, 0), (0, 800), (400, 400))",Berk14,,deepseek-v4-flash
+Right,Left,"((500, 500), (800, 200), (0, 0))",Berk27,,deepseek-v4-flash

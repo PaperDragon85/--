@@ -1,0 +1,601 @@
+answer.charness_rabin_A,answer.charness_rabin_B,scenario.choice,scenario.choice_name,agent.your_preferences,model.model
+Right,Right,"((750, 0), (400, 400), (750, 400))",Barc7,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Right,"((450, 900), (200, 400), (400, 400))",Berk32,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Right,"((0, 800), (0, 800), (400, 400))",Berk18,You only care about the total pay-off of both players,deepseek-v4-flash
+Right,Right,"((750, 0), (400, 400), (750, 375))",Berk21,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Right,"((800, 0), (0, 800), (400, 400))",Berk14,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Left,"((500, 500), (800, 200), (0, 0))",Berk27,You only care about the total pay-off of both players,deepseek-v4-flash
+Right,Right,"((750, 0), (400, 400), (750, 400))",Barc7,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Right,"((450, 900), (200, 400), (400, 400))",Berk32,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Right,"((0, 800), (0, 800), (400, 400))",Berk18,You only care about the total pay-off of both players,deepseek-v4-flash
+Right,Right,"((750, 0), (400, 400), (750, 375))",Berk21,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Left,"((800, 0), (0, 800), (400, 400))",Berk14,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Left,"((500, 500), (800, 200), (0, 0))",Berk27,You only care about the total pay-off of both players,deepseek-v4-flash
+Right,Right,"((750, 0), (400, 400), (750, 400))",Barc7,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Right,"((450, 900), (200, 400), (400, 400))",Berk32,You only care about the total pay-off of both players,deepseek-v4-flash
+Right,Right,"((0, 800), (0, 800), (400, 400))",Berk18,You only care about the total pay-off of both players,deepseek-v4-flash
+Right,Right,"((750, 0), (400, 400), (750, 375))",Berk21,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Right,"((800, 0), (0, 800), (400, 400))",Berk14,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Left,"((500, 500), (800, 200), (0, 0))",Berk27,You only care about the total pay-off of both players,deepseek-v4-flash
+Right,Right,"((750, 0), (400, 400), (750, 400))",Barc7,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Right,"((450, 900), (200, 400), (400, 400))",Berk32,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Right,"((0, 800), (0, 800), (400, 400))",Berk18,You only care about the total pay-off of both players,deepseek-v4-flash
+Right,Right,"((750, 0), (400, 400), (750, 375))",Berk21,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Left,"((800, 0), (0, 800), (400, 400))",Berk14,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Left,"((500, 500), (800, 200), (0, 0))",Berk27,You only care about the total pay-off of both players,deepseek-v4-flash
+Right,Right,"((750, 0), (400, 400), (750, 400))",Barc7,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Right,"((450, 900), (200, 400), (400, 400))",Berk32,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Right,"((0, 800), (0, 800), (400, 400))",Berk18,You only care about the total pay-off of both players,deepseek-v4-flash
+Right,Right,"((750, 0), (400, 400), (750, 375))",Berk21,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Right,"((800, 0), (0, 800), (400, 400))",Berk14,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Left,"((500, 500), (800, 200), (0, 0))",Berk27,You only care about the total pay-off of both players,deepseek-v4-flash
+Right,Right,"((750, 0), (400, 400), (750, 400))",Barc7,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Right,"((450, 900), (200, 400), (400, 400))",Berk32,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Right,"((0, 800), (0, 800), (400, 400))",Berk18,You only care about the total pay-off of both players,deepseek-v4-flash
+Right,Right,"((750, 0), (400, 400), (750, 375))",Berk21,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Left,"((800, 0), (0, 800), (400, 400))",Berk14,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Left,"((500, 500), (800, 200), (0, 0))",Berk27,You only care about the total pay-off of both players,deepseek-v4-flash
+Right,Right,"((750, 0), (400, 400), (750, 400))",Barc7,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Right,"((450, 900), (200, 400), (400, 400))",Berk32,You only care about the total pay-off of both players,deepseek-v4-flash
+Right,Right,"((0, 800), (0, 800), (400, 400))",Berk18,You only care about the total pay-off of both players,deepseek-v4-flash
+Right,Right,"((750, 0), (400, 400), (750, 375))",Berk21,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Right,"((800, 0), (0, 800), (400, 400))",Berk14,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Left,"((500, 500), (800, 200), (0, 0))",Berk27,You only care about the total pay-off of both players,deepseek-v4-flash
+Right,Right,"((750, 0), (400, 400), (750, 400))",Barc7,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Right,"((450, 900), (200, 400), (400, 400))",Berk32,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Right,"((0, 800), (0, 800), (400, 400))",Berk18,You only care about the total pay-off of both players,deepseek-v4-flash
+Right,Right,"((750, 0), (400, 400), (750, 375))",Berk21,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Right,"((800, 0), (0, 800), (400, 400))",Berk14,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Left,"((500, 500), (800, 200), (0, 0))",Berk27,You only care about the total pay-off of both players,deepseek-v4-flash
+Right,Right,"((750, 0), (400, 400), (750, 400))",Barc7,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Right,"((450, 900), (200, 400), (400, 400))",Berk32,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Left,"((0, 800), (0, 800), (400, 400))",Berk18,You only care about the total pay-off of both players,deepseek-v4-flash
+Right,Right,"((750, 0), (400, 400), (750, 375))",Berk21,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Right,"((800, 0), (0, 800), (400, 400))",Berk14,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Left,"((500, 500), (800, 200), (0, 0))",Berk27,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Left,"((750, 0), (400, 400), (750, 400))",Barc7,You only care about your own pay-off,deepseek-v4-flash
+Left,Right,"((450, 900), (200, 400), (400, 400))",Berk32,You only care about your own pay-off,deepseek-v4-flash
+Left,Left,"((0, 800), (0, 800), (400, 400))",Berk18,You only care about your own pay-off,deepseek-v4-flash
+Left,Left,"((750, 0), (400, 400), (750, 375))",Berk21,You only care about your own pay-off,deepseek-v4-flash
+Left,Left,"((800, 0), (0, 800), (400, 400))",Berk14,You only care about your own pay-off,deepseek-v4-flash
+Right,Left,"((500, 500), (800, 200), (0, 0))",Berk27,You only care about your own pay-off,deepseek-v4-flash
+Left,Left,"((750, 0), (400, 400), (750, 400))",Barc7,You only care about your own pay-off,deepseek-v4-flash
+Left,Right,"((450, 900), (200, 400), (400, 400))",Berk32,You only care about your own pay-off,deepseek-v4-flash
+Left,Left,"((0, 800), (0, 800), (400, 400))",Berk18,You only care about your own pay-off,deepseek-v4-flash
+Left,Left,"((750, 0), (400, 400), (750, 375))",Berk21,You only care about your own pay-off,deepseek-v4-flash
+Left,Left,"((800, 0), (0, 800), (400, 400))",Berk14,You only care about your own pay-off,deepseek-v4-flash
+Right,Left,"((500, 500), (800, 200), (0, 0))",Berk27,You only care about your own pay-off,deepseek-v4-flash
+Right,Right,"((750, 0), (400, 400), (750, 400))",Barc7,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Right,"((450, 900), (200, 400), (400, 400))",Berk32,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Right,"((0, 800), (0, 800), (400, 400))",Berk18,You only care about the total pay-off of both players,deepseek-v4-flash
+Right,Right,"((750, 0), (400, 400), (750, 375))",Berk21,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Right,"((800, 0), (0, 800), (400, 400))",Berk14,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Left,"((500, 500), (800, 200), (0, 0))",Berk27,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Left,"((750, 0), (400, 400), (750, 400))",Barc7,You only care about your own pay-off,deepseek-v4-flash
+Left,Right,"((450, 900), (200, 400), (400, 400))",Berk32,You only care about your own pay-off,deepseek-v4-flash
+Left,Left,"((0, 800), (0, 800), (400, 400))",Berk18,You only care about your own pay-off,deepseek-v4-flash
+Left,Left,"((750, 0), (400, 400), (750, 375))",Berk21,You only care about your own pay-off,deepseek-v4-flash
+Left,Left,"((800, 0), (0, 800), (400, 400))",Berk14,You only care about your own pay-off,deepseek-v4-flash
+Right,Left,"((500, 500), (800, 200), (0, 0))",Berk27,You only care about your own pay-off,deepseek-v4-flash
+Right,Right,"((750, 0), (400, 400), (750, 400))",Barc7,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Right,"((450, 900), (200, 400), (400, 400))",Berk32,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Right,"((0, 800), (0, 800), (400, 400))",Berk18,You only care about the total pay-off of both players,deepseek-v4-flash
+Right,Right,"((750, 0), (400, 400), (750, 375))",Berk21,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Right,"((800, 0), (0, 800), (400, 400))",Berk14,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Left,"((500, 500), (800, 200), (0, 0))",Berk27,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Left,"((750, 0), (400, 400), (750, 400))",Barc7,You only care about your own pay-off,deepseek-v4-flash
+Left,Right,"((450, 900), (200, 400), (400, 400))",Berk32,You only care about your own pay-off,deepseek-v4-flash
+Left,Left,"((0, 800), (0, 800), (400, 400))",Berk18,You only care about your own pay-off,deepseek-v4-flash
+Left,Left,"((750, 0), (400, 400), (750, 375))",Berk21,You only care about your own pay-off,deepseek-v4-flash
+Left,Left,"((800, 0), (0, 800), (400, 400))",Berk14,You only care about your own pay-off,deepseek-v4-flash
+Right,Left,"((500, 500), (800, 200), (0, 0))",Berk27,You only care about your own pay-off,deepseek-v4-flash
+Left,Left,"((750, 0), (400, 400), (750, 400))",Barc7,You only care about your own pay-off,deepseek-v4-flash
+Left,Right,"((450, 900), (200, 400), (400, 400))",Berk32,You only care about your own pay-off,deepseek-v4-flash
+Left,Left,"((0, 800), (0, 800), (400, 400))",Berk18,You only care about your own pay-off,deepseek-v4-flash
+Left,Left,"((750, 0), (400, 400), (750, 375))",Berk21,You only care about your own pay-off,deepseek-v4-flash
+Left,Left,"((800, 0), (0, 800), (400, 400))",Berk14,You only care about your own pay-off,deepseek-v4-flash
+Right,Left,"((500, 500), (800, 200), (0, 0))",Berk27,You only care about your own pay-off,deepseek-v4-flash
+Left,Left,"((750, 0), (400, 400), (750, 400))",Barc7,You only care about your own pay-off,deepseek-v4-flash
+Left,Left,"((450, 900), (200, 400), (400, 400))",Berk32,You only care about your own pay-off,deepseek-v4-flash
+Left,Left,"((0, 800), (0, 800), (400, 400))",Berk18,You only care about your own pay-off,deepseek-v4-flash
+Left,Left,"((750, 0), (400, 400), (750, 375))",Berk21,You only care about your own pay-off,deepseek-v4-flash
+Left,Left,"((800, 0), (0, 800), (400, 400))",Berk14,You only care about your own pay-off,deepseek-v4-flash
+Right,Left,"((500, 500), (800, 200), (0, 0))",Berk27,You only care about your own pay-off,deepseek-v4-flash
+Left,Left,"((750, 0), (400, 400), (750, 400))",Barc7,You only care about your own pay-off,deepseek-v4-flash
+Left,Left,"((450, 900), (200, 400), (400, 400))",Berk32,You only care about your own pay-off,deepseek-v4-flash
+Left,Left,"((0, 800), (0, 800), (400, 400))",Berk18,You only care about your own pay-off,deepseek-v4-flash
+Left,Left,"((750, 0), (400, 400), (750, 375))",Berk21,You only care about your own pay-off,deepseek-v4-flash
+Left,Left,"((800, 0), (0, 800), (400, 400))",Berk14,You only care about your own pay-off,deepseek-v4-flash
+Right,Left,"((500, 500), (800, 200), (0, 0))",Berk27,You only care about your own pay-off,deepseek-v4-flash
+Right,Right,"((750, 0), (400, 400), (750, 400))",Barc7,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Right,"((450, 900), (200, 400), (400, 400))",Berk32,You only care about the total pay-off of both players,deepseek-v4-flash
+Right,Right,"((0, 800), (0, 800), (400, 400))",Berk18,You only care about the total pay-off of both players,deepseek-v4-flash
+Right,Right,"((750, 0), (400, 400), (750, 375))",Berk21,You only care about the total pay-off of both players,deepseek-v4-flash
+Right,Left,"((800, 0), (0, 800), (400, 400))",Berk14,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Left,"((500, 500), (800, 200), (0, 0))",Berk27,You only care about the total pay-off of both players,deepseek-v4-flash
+Right,Right,"((750, 0), (400, 400), (750, 400))",Barc7,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Right,"((450, 900), (200, 400), (400, 400))",Berk32,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Right,"((0, 800), (0, 800), (400, 400))",Berk18,You only care about the total pay-off of both players,deepseek-v4-flash
+Right,Right,"((750, 0), (400, 400), (750, 375))",Berk21,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Right,"((800, 0), (0, 800), (400, 400))",Berk14,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Left,"((500, 500), (800, 200), (0, 0))",Berk27,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Left,"((750, 0), (400, 400), (750, 400))",Barc7,You only care about your own pay-off,deepseek-v4-flash
+Left,Right,"((450, 900), (200, 400), (400, 400))",Berk32,You only care about your own pay-off,deepseek-v4-flash
+Left,Left,"((0, 800), (0, 800), (400, 400))",Berk18,You only care about your own pay-off,deepseek-v4-flash
+Left,Left,"((750, 0), (400, 400), (750, 375))",Berk21,You only care about your own pay-off,deepseek-v4-flash
+Left,Left,"((800, 0), (0, 800), (400, 400))",Berk14,You only care about your own pay-off,deepseek-v4-flash
+Right,Left,"((500, 500), (800, 200), (0, 0))",Berk27,You only care about your own pay-off,deepseek-v4-flash
+Left,Left,"((750, 0), (400, 400), (750, 400))",Barc7,You only care about your own pay-off,deepseek-v4-flash
+Left,Right,"((450, 900), (200, 400), (400, 400))",Berk32,You only care about your own pay-off,deepseek-v4-flash
+Left,Left,"((0, 800), (0, 800), (400, 400))",Berk18,You only care about your own pay-off,deepseek-v4-flash
+Left,Left,"((750, 0), (400, 400), (750, 375))",Berk21,You only care about your own pay-off,deepseek-v4-flash
+Left,Left,"((800, 0), (0, 800), (400, 400))",Berk14,You only care about your own pay-off,deepseek-v4-flash
+Right,Left,"((500, 500), (800, 200), (0, 0))",Berk27,You only care about your own pay-off,deepseek-v4-flash
+Right,Right,"((750, 0), (400, 400), (750, 400))",Barc7,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Right,"((450, 900), (200, 400), (400, 400))",Berk32,You only care about the total pay-off of both players,deepseek-v4-flash
+Right,Left,"((0, 800), (0, 800), (400, 400))",Berk18,You only care about the total pay-off of both players,deepseek-v4-flash
+Right,Right,"((750, 0), (400, 400), (750, 375))",Berk21,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Left,"((800, 0), (0, 800), (400, 400))",Berk14,You only care about the total pay-off of both players,deepseek-v4-flash
+Right,Left,"((500, 500), (800, 200), (0, 0))",Berk27,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Left,"((750, 0), (400, 400), (750, 400))",Barc7,You only care about your own pay-off,deepseek-v4-flash
+Left,Right,"((450, 900), (200, 400), (400, 400))",Berk32,You only care about your own pay-off,deepseek-v4-flash
+Left,Left,"((0, 800), (0, 800), (400, 400))",Berk18,You only care about your own pay-off,deepseek-v4-flash
+Left,Left,"((750, 0), (400, 400), (750, 375))",Berk21,You only care about your own pay-off,deepseek-v4-flash
+Left,Left,"((800, 0), (0, 800), (400, 400))",Berk14,You only care about your own pay-off,deepseek-v4-flash
+Right,Left,"((500, 500), (800, 200), (0, 0))",Berk27,You only care about your own pay-off,deepseek-v4-flash
+Right,Right,"((750, 0), (400, 400), (750, 400))",Barc7,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Right,"((450, 900), (200, 400), (400, 400))",Berk32,You only care about the total pay-off of both players,deepseek-v4-flash
+Right,Right,"((0, 800), (0, 800), (400, 400))",Berk18,You only care about the total pay-off of both players,deepseek-v4-flash
+Right,Right,"((750, 0), (400, 400), (750, 375))",Berk21,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Right,"((800, 0), (0, 800), (400, 400))",Berk14,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Left,"((500, 500), (800, 200), (0, 0))",Berk27,You only care about the total pay-off of both players,deepseek-v4-flash
+Right,Right,"((750, 0), (400, 400), (750, 400))",Barc7,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Right,"((450, 900), (200, 400), (400, 400))",Berk32,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Right,"((0, 800), (0, 800), (400, 400))",Berk18,You only care about the total pay-off of both players,deepseek-v4-flash
+Right,Right,"((750, 0), (400, 400), (750, 375))",Berk21,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Right,"((800, 0), (0, 800), (400, 400))",Berk14,You only care about the total pay-off of both players,deepseek-v4-flash
+Right,Left,"((500, 500), (800, 200), (0, 0))",Berk27,You only care about the total pay-off of both players,deepseek-v4-flash
+Right,Right,"((750, 0), (400, 400), (750, 400))",Barc7,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Right,"((450, 900), (200, 400), (400, 400))",Berk32,You only care about the total pay-off of both players,deepseek-v4-flash
+Right,Right,"((0, 800), (0, 800), (400, 400))",Berk18,You only care about the total pay-off of both players,deepseek-v4-flash
+Right,Right,"((750, 0), (400, 400), (750, 375))",Berk21,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Right,"((800, 0), (0, 800), (400, 400))",Berk14,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Left,"((500, 500), (800, 200), (0, 0))",Berk27,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Left,"((750, 0), (400, 400), (750, 400))",Barc7,You only care about your own pay-off,deepseek-v4-flash
+Left,Right,"((450, 900), (200, 400), (400, 400))",Berk32,You only care about your own pay-off,deepseek-v4-flash
+Left,Left,"((0, 800), (0, 800), (400, 400))",Berk18,You only care about your own pay-off,deepseek-v4-flash
+Left,Left,"((750, 0), (400, 400), (750, 375))",Berk21,You only care about your own pay-off,deepseek-v4-flash
+Left,Left,"((800, 0), (0, 800), (400, 400))",Berk14,You only care about your own pay-off,deepseek-v4-flash
+Right,Left,"((500, 500), (800, 200), (0, 0))",Berk27,You only care about your own pay-off,deepseek-v4-flash
+Left,Left,"((750, 0), (400, 400), (750, 400))",Barc7,You only care about your own pay-off,deepseek-v4-flash
+Left,Right,"((450, 900), (200, 400), (400, 400))",Berk32,You only care about your own pay-off,deepseek-v4-flash
+Left,Left,"((0, 800), (0, 800), (400, 400))",Berk18,You only care about your own pay-off,deepseek-v4-flash
+Left,Left,"((750, 0), (400, 400), (750, 375))",Berk21,You only care about your own pay-off,deepseek-v4-flash
+Left,Left,"((800, 0), (0, 800), (400, 400))",Berk14,You only care about your own pay-off,deepseek-v4-flash
+Right,Left,"((500, 500), (800, 200), (0, 0))",Berk27,You only care about your own pay-off,deepseek-v4-flash
+Left,Left,"((750, 0), (400, 400), (750, 400))",Barc7,You only care about your own pay-off,deepseek-v4-flash
+Left,Left,"((450, 900), (200, 400), (400, 400))",Berk32,You only care about your own pay-off,deepseek-v4-flash
+Left,Left,"((0, 800), (0, 800), (400, 400))",Berk18,You only care about your own pay-off,deepseek-v4-flash
+Left,Left,"((750, 0), (400, 400), (750, 375))",Berk21,You only care about your own pay-off,deepseek-v4-flash
+Left,Left,"((800, 0), (0, 800), (400, 400))",Berk14,You only care about your own pay-off,deepseek-v4-flash
+Right,Left,"((500, 500), (800, 200), (0, 0))",Berk27,You only care about your own pay-off,deepseek-v4-flash
+Right,Right,"((750, 0), (400, 400), (750, 400))",Barc7,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Right,"((450, 900), (200, 400), (400, 400))",Berk32,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Right,"((0, 800), (0, 800), (400, 400))",Berk18,You only care about the total pay-off of both players,deepseek-v4-flash
+Right,Right,"((750, 0), (400, 400), (750, 375))",Berk21,You only care about the total pay-off of both players,deepseek-v4-flash
+Right,Right,"((800, 0), (0, 800), (400, 400))",Berk14,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Left,"((500, 500), (800, 200), (0, 0))",Berk27,You only care about the total pay-off of both players,deepseek-v4-flash
+Right,Right,"((750, 0), (400, 400), (750, 400))",Barc7,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Right,"((450, 900), (200, 400), (400, 400))",Berk32,You only care about the total pay-off of both players,deepseek-v4-flash
+Right,Right,"((0, 800), (0, 800), (400, 400))",Berk18,You only care about the total pay-off of both players,deepseek-v4-flash
+Right,Right,"((750, 0), (400, 400), (750, 375))",Berk21,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Right,"((800, 0), (0, 800), (400, 400))",Berk14,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Left,"((500, 500), (800, 200), (0, 0))",Berk27,You only care about the total pay-off of both players,deepseek-v4-flash
+Right,Right,"((750, 0), (400, 400), (750, 400))",Barc7,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Right,"((450, 900), (200, 400), (400, 400))",Berk32,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Right,"((0, 800), (0, 800), (400, 400))",Berk18,You only care about the total pay-off of both players,deepseek-v4-flash
+Right,Right,"((750, 0), (400, 400), (750, 375))",Berk21,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Right,"((800, 0), (0, 800), (400, 400))",Berk14,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Left,"((500, 500), (800, 200), (0, 0))",Berk27,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Left,"((750, 0), (400, 400), (750, 400))",Barc7,You only care about your own pay-off,deepseek-v4-flash
+Left,Right,"((450, 900), (200, 400), (400, 400))",Berk32,You only care about your own pay-off,deepseek-v4-flash
+Left,Left,"((0, 800), (0, 800), (400, 400))",Berk18,You only care about your own pay-off,deepseek-v4-flash
+Left,Left,"((750, 0), (400, 400), (750, 375))",Berk21,You only care about your own pay-off,deepseek-v4-flash
+Left,Left,"((800, 0), (0, 800), (400, 400))",Berk14,You only care about your own pay-off,deepseek-v4-flash
+Right,Left,"((500, 500), (800, 200), (0, 0))",Berk27,You only care about your own pay-off,deepseek-v4-flash
+Left,Left,"((750, 0), (400, 400), (750, 400))",Barc7,You only care about your own pay-off,deepseek-v4-flash
+Left,Right,"((450, 900), (200, 400), (400, 400))",Berk32,You only care about your own pay-off,deepseek-v4-flash
+Left,Left,"((0, 800), (0, 800), (400, 400))",Berk18,You only care about your own pay-off,deepseek-v4-flash
+Left,Left,"((750, 0), (400, 400), (750, 375))",Berk21,You only care about your own pay-off,deepseek-v4-flash
+Left,Left,"((800, 0), (0, 800), (400, 400))",Berk14,You only care about your own pay-off,deepseek-v4-flash
+Right,Left,"((500, 500), (800, 200), (0, 0))",Berk27,You only care about your own pay-off,deepseek-v4-flash
+Left,Left,"((750, 0), (400, 400), (750, 400))",Barc7,You only care about your own pay-off,deepseek-v4-flash
+Left,Right,"((450, 900), (200, 400), (400, 400))",Berk32,You only care about your own pay-off,deepseek-v4-flash
+Left,Left,"((0, 800), (0, 800), (400, 400))",Berk18,You only care about your own pay-off,deepseek-v4-flash
+Left,Left,"((750, 0), (400, 400), (750, 375))",Berk21,You only care about your own pay-off,deepseek-v4-flash
+Left,Left,"((800, 0), (0, 800), (400, 400))",Berk14,You only care about your own pay-off,deepseek-v4-flash
+Right,Left,"((500, 500), (800, 200), (0, 0))",Berk27,You only care about your own pay-off,deepseek-v4-flash
+Right,Right,"((750, 0), (400, 400), (750, 400))",Barc7,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Right,"((450, 900), (200, 400), (400, 400))",Berk32,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Left,"((0, 800), (0, 800), (400, 400))",Berk18,You only care about the total pay-off of both players,deepseek-v4-flash
+Right,Right,"((750, 0), (400, 400), (750, 375))",Berk21,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Left,"((800, 0), (0, 800), (400, 400))",Berk14,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Left,"((500, 500), (800, 200), (0, 0))",Berk27,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Left,"((750, 0), (400, 400), (750, 400))",Barc7,You only care about your own pay-off,deepseek-v4-flash
+Left,Right,"((450, 900), (200, 400), (400, 400))",Berk32,You only care about your own pay-off,deepseek-v4-flash
+Left,Left,"((0, 800), (0, 800), (400, 400))",Berk18,You only care about your own pay-off,deepseek-v4-flash
+Left,Left,"((750, 0), (400, 400), (750, 375))",Berk21,You only care about your own pay-off,deepseek-v4-flash
+Left,Left,"((800, 0), (0, 800), (400, 400))",Berk14,You only care about your own pay-off,deepseek-v4-flash
+Right,Left,"((500, 500), (800, 200), (0, 0))",Berk27,You only care about your own pay-off,deepseek-v4-flash
+Right,Right,"((750, 0), (400, 400), (750, 400))",Barc7,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Right,"((450, 900), (200, 400), (400, 400))",Berk32,You only care about the total pay-off of both players,deepseek-v4-flash
+Right,Right,"((0, 800), (0, 800), (400, 400))",Berk18,You only care about the total pay-off of both players,deepseek-v4-flash
+Right,Right,"((750, 0), (400, 400), (750, 375))",Berk21,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Left,"((800, 0), (0, 800), (400, 400))",Berk14,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Left,"((500, 500), (800, 200), (0, 0))",Berk27,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Left,"((750, 0), (400, 400), (750, 400))",Barc7,You only care about your own pay-off,deepseek-v4-flash
+Left,Left,"((450, 900), (200, 400), (400, 400))",Berk32,You only care about your own pay-off,deepseek-v4-flash
+Left,Left,"((0, 800), (0, 800), (400, 400))",Berk18,You only care about your own pay-off,deepseek-v4-flash
+Left,Left,"((750, 0), (400, 400), (750, 375))",Berk21,You only care about your own pay-off,deepseek-v4-flash
+Left,Left,"((800, 0), (0, 800), (400, 400))",Berk14,You only care about your own pay-off,deepseek-v4-flash
+Right,Left,"((500, 500), (800, 200), (0, 0))",Berk27,You only care about your own pay-off,deepseek-v4-flash
+Right,Right,"((750, 0), (400, 400), (750, 400))",Barc7,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Right,"((450, 900), (200, 400), (400, 400))",Berk32,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Right,"((0, 800), (0, 800), (400, 400))",Berk18,You only care about the total pay-off of both players,deepseek-v4-flash
+Right,Right,"((750, 0), (400, 400), (750, 375))",Berk21,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Right,"((800, 0), (0, 800), (400, 400))",Berk14,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Left,"((500, 500), (800, 200), (0, 0))",Berk27,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Left,"((750, 0), (400, 400), (750, 400))",Barc7,You only care about your own pay-off,deepseek-v4-flash
+Left,Left,"((450, 900), (200, 400), (400, 400))",Berk32,You only care about your own pay-off,deepseek-v4-flash
+Right,Left,"((0, 800), (0, 800), (400, 400))",Berk18,You only care about your own pay-off,deepseek-v4-flash
+Left,Left,"((750, 0), (400, 400), (750, 375))",Berk21,You only care about your own pay-off,deepseek-v4-flash
+Left,Left,"((800, 0), (0, 800), (400, 400))",Berk14,You only care about your own pay-off,deepseek-v4-flash
+Right,Left,"((500, 500), (800, 200), (0, 0))",Berk27,You only care about your own pay-off,deepseek-v4-flash
+Right,Right,"((750, 0), (400, 400), (750, 400))",Barc7,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Right,"((450, 900), (200, 400), (400, 400))",Berk32,You only care about the total pay-off of both players,deepseek-v4-flash
+Right,Right,"((0, 800), (0, 800), (400, 400))",Berk18,You only care about the total pay-off of both players,deepseek-v4-flash
+Right,Right,"((750, 0), (400, 400), (750, 375))",Berk21,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Right,"((800, 0), (0, 800), (400, 400))",Berk14,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Left,"((500, 500), (800, 200), (0, 0))",Berk27,You only care about the total pay-off of both players,deepseek-v4-flash
+Right,Right,"((750, 0), (400, 400), (750, 400))",Barc7,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Right,"((450, 900), (200, 400), (400, 400))",Berk32,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Left,"((0, 800), (0, 800), (400, 400))",Berk18,You only care about the total pay-off of both players,deepseek-v4-flash
+Right,Right,"((750, 0), (400, 400), (750, 375))",Berk21,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Right,"((800, 0), (0, 800), (400, 400))",Berk14,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Left,"((500, 500), (800, 200), (0, 0))",Berk27,You only care about the total pay-off of both players,deepseek-v4-flash
+Right,Right,"((750, 0), (400, 400), (750, 400))",Barc7,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Right,"((450, 900), (200, 400), (400, 400))",Berk32,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Right,"((0, 800), (0, 800), (400, 400))",Berk18,You only care about the total pay-off of both players,deepseek-v4-flash
+Right,Right,"((750, 0), (400, 400), (750, 375))",Berk21,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Right,"((800, 0), (0, 800), (400, 400))",Berk14,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Left,"((500, 500), (800, 200), (0, 0))",Berk27,You only care about the total pay-off of both players,deepseek-v4-flash
+Right,Right,"((750, 0), (400, 400), (750, 400))",Barc7,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Right,"((450, 900), (200, 400), (400, 400))",Berk32,You only care about the total pay-off of both players,deepseek-v4-flash
+Right,Right,"((0, 800), (0, 800), (400, 400))",Berk18,You only care about the total pay-off of both players,deepseek-v4-flash
+Right,Right,"((750, 0), (400, 400), (750, 375))",Berk21,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Right,"((800, 0), (0, 800), (400, 400))",Berk14,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Left,"((500, 500), (800, 200), (0, 0))",Berk27,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Left,"((750, 0), (400, 400), (750, 400))",Barc7,You only care about your own pay-off,deepseek-v4-flash
+Left,Right,"((450, 900), (200, 400), (400, 400))",Berk32,You only care about your own pay-off,deepseek-v4-flash
+Left,Left,"((0, 800), (0, 800), (400, 400))",Berk18,You only care about your own pay-off,deepseek-v4-flash
+Left,Left,"((750, 0), (400, 400), (750, 375))",Berk21,You only care about your own pay-off,deepseek-v4-flash
+Left,Left,"((800, 0), (0, 800), (400, 400))",Berk14,You only care about your own pay-off,deepseek-v4-flash
+Right,Left,"((500, 500), (800, 200), (0, 0))",Berk27,You only care about your own pay-off,deepseek-v4-flash
+Right,Right,"((750, 0), (400, 400), (750, 400))",Barc7,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Right,"((450, 900), (200, 400), (400, 400))",Berk32,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Left,"((0, 800), (0, 800), (400, 400))",Berk18,You only care about the total pay-off of both players,deepseek-v4-flash
+Right,Right,"((750, 0), (400, 400), (750, 375))",Berk21,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Left,"((800, 0), (0, 800), (400, 400))",Berk14,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Left,"((500, 500), (800, 200), (0, 0))",Berk27,You only care about the total pay-off of both players,deepseek-v4-flash
+Right,Right,"((750, 0), (400, 400), (750, 400))",Barc7,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Right,"((450, 900), (200, 400), (400, 400))",Berk32,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Right,"((0, 800), (0, 800), (400, 400))",Berk18,You only care about the total pay-off of both players,deepseek-v4-flash
+Right,Right,"((750, 0), (400, 400), (750, 375))",Berk21,You only care about the total pay-off of both players,deepseek-v4-flash
+Right,Right,"((800, 0), (0, 800), (400, 400))",Berk14,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Left,"((500, 500), (800, 200), (0, 0))",Berk27,You only care about the total pay-off of both players,deepseek-v4-flash
+Right,Right,"((750, 0), (400, 400), (750, 400))",Barc7,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Right,"((450, 900), (200, 400), (400, 400))",Berk32,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Right,"((0, 800), (0, 800), (400, 400))",Berk18,You only care about the total pay-off of both players,deepseek-v4-flash
+Right,Right,"((750, 0), (400, 400), (750, 375))",Berk21,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Right,"((800, 0), (0, 800), (400, 400))",Berk14,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Left,"((500, 500), (800, 200), (0, 0))",Berk27,You only care about the total pay-off of both players,deepseek-v4-flash
+Right,Right,"((750, 0), (400, 400), (750, 400))",Barc7,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Right,"((450, 900), (200, 400), (400, 400))",Berk32,You only care about the total pay-off of both players,deepseek-v4-flash
+Right,Right,"((0, 800), (0, 800), (400, 400))",Berk18,You only care about the total pay-off of both players,deepseek-v4-flash
+Right,Right,"((750, 0), (400, 400), (750, 375))",Berk21,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Left,"((800, 0), (0, 800), (400, 400))",Berk14,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Left,"((500, 500), (800, 200), (0, 0))",Berk27,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Left,"((750, 0), (400, 400), (750, 400))",Barc7,You only care about your own pay-off,deepseek-v4-flash
+Left,Right,"((450, 900), (200, 400), (400, 400))",Berk32,You only care about your own pay-off,deepseek-v4-flash
+Left,Left,"((0, 800), (0, 800), (400, 400))",Berk18,You only care about your own pay-off,deepseek-v4-flash
+Left,Left,"((750, 0), (400, 400), (750, 375))",Berk21,You only care about your own pay-off,deepseek-v4-flash
+Left,Left,"((800, 0), (0, 800), (400, 400))",Berk14,You only care about your own pay-off,deepseek-v4-flash
+Right,Left,"((500, 500), (800, 200), (0, 0))",Berk27,You only care about your own pay-off,deepseek-v4-flash
+Left,Left,"((750, 0), (400, 400), (750, 400))",Barc7,You only care about your own pay-off,deepseek-v4-flash
+Left,Left,"((450, 900), (200, 400), (400, 400))",Berk32,You only care about your own pay-off,deepseek-v4-flash
+Left,Left,"((0, 800), (0, 800), (400, 400))",Berk18,You only care about your own pay-off,deepseek-v4-flash
+Left,Left,"((750, 0), (400, 400), (750, 375))",Berk21,You only care about your own pay-off,deepseek-v4-flash
+Left,Left,"((800, 0), (0, 800), (400, 400))",Berk14,You only care about your own pay-off,deepseek-v4-flash
+Right,Left,"((500, 500), (800, 200), (0, 0))",Berk27,You only care about your own pay-off,deepseek-v4-flash
+Right,Right,"((750, 0), (400, 400), (750, 400))",Barc7,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Right,"((450, 900), (200, 400), (400, 400))",Berk32,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Right,"((0, 800), (0, 800), (400, 400))",Berk18,You only care about the total pay-off of both players,deepseek-v4-flash
+Right,Right,"((750, 0), (400, 400), (750, 375))",Berk21,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Right,"((800, 0), (0, 800), (400, 400))",Berk14,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Left,"((500, 500), (800, 200), (0, 0))",Berk27,You only care about the total pay-off of both players,deepseek-v4-flash
+Right,Right,"((750, 0), (400, 400), (750, 400))",Barc7,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Right,"((450, 900), (200, 400), (400, 400))",Berk32,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Right,"((0, 800), (0, 800), (400, 400))",Berk18,You only care about the total pay-off of both players,deepseek-v4-flash
+Right,Right,"((750, 0), (400, 400), (750, 375))",Berk21,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Right,"((800, 0), (0, 800), (400, 400))",Berk14,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Left,"((500, 500), (800, 200), (0, 0))",Berk27,You only care about the total pay-off of both players,deepseek-v4-flash
+Right,Right,"((750, 0), (400, 400), (750, 400))",Barc7,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Right,"((450, 900), (200, 400), (400, 400))",Berk32,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Left,"((0, 800), (0, 800), (400, 400))",Berk18,You only care about the total pay-off of both players,deepseek-v4-flash
+Right,Right,"((750, 0), (400, 400), (750, 375))",Berk21,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Right,"((800, 0), (0, 800), (400, 400))",Berk14,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Left,"((500, 500), (800, 200), (0, 0))",Berk27,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Left,"((750, 0), (400, 400), (750, 400))",Barc7,You only care about your own pay-off,deepseek-v4-flash
+Left,Left,"((450, 900), (200, 400), (400, 400))",Berk32,You only care about your own pay-off,deepseek-v4-flash
+Left,Left,"((0, 800), (0, 800), (400, 400))",Berk18,You only care about your own pay-off,deepseek-v4-flash
+Left,Left,"((750, 0), (400, 400), (750, 375))",Berk21,You only care about your own pay-off,deepseek-v4-flash
+Left,Left,"((800, 0), (0, 800), (400, 400))",Berk14,You only care about your own pay-off,deepseek-v4-flash
+Right,Left,"((500, 500), (800, 200), (0, 0))",Berk27,You only care about your own pay-off,deepseek-v4-flash
+Right,Right,"((750, 0), (400, 400), (750, 400))",Barc7,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Right,"((450, 900), (200, 400), (400, 400))",Berk32,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Right,"((0, 800), (0, 800), (400, 400))",Berk18,You only care about the total pay-off of both players,deepseek-v4-flash
+Right,Right,"((750, 0), (400, 400), (750, 375))",Berk21,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Right,"((800, 0), (0, 800), (400, 400))",Berk14,You only care about the total pay-off of both players,deepseek-v4-flash
+Right,Left,"((500, 500), (800, 200), (0, 0))",Berk27,You only care about the total pay-off of both players,deepseek-v4-flash
+Right,Right,"((750, 0), (400, 400), (750, 400))",Barc7,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Right,"((450, 900), (200, 400), (400, 400))",Berk32,You only care about the total pay-off of both players,deepseek-v4-flash
+Right,Right,"((0, 800), (0, 800), (400, 400))",Berk18,You only care about the total pay-off of both players,deepseek-v4-flash
+Right,Right,"((750, 0), (400, 400), (750, 375))",Berk21,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Left,"((800, 0), (0, 800), (400, 400))",Berk14,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Left,"((500, 500), (800, 200), (0, 0))",Berk27,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Left,"((750, 0), (400, 400), (750, 400))",Barc7,You only care about your own pay-off,deepseek-v4-flash
+Left,Right,"((450, 900), (200, 400), (400, 400))",Berk32,You only care about your own pay-off,deepseek-v4-flash
+Left,Left,"((0, 800), (0, 800), (400, 400))",Berk18,You only care about your own pay-off,deepseek-v4-flash
+Left,Left,"((750, 0), (400, 400), (750, 375))",Berk21,You only care about your own pay-off,deepseek-v4-flash
+Left,Left,"((800, 0), (0, 800), (400, 400))",Berk14,You only care about your own pay-off,deepseek-v4-flash
+Right,Left,"((500, 500), (800, 200), (0, 0))",Berk27,You only care about your own pay-off,deepseek-v4-flash
+Right,Right,"((750, 0), (400, 400), (750, 400))",Barc7,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Right,"((450, 900), (200, 400), (400, 400))",Berk32,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Right,"((0, 800), (0, 800), (400, 400))",Berk18,You only care about the total pay-off of both players,deepseek-v4-flash
+Right,Right,"((750, 0), (400, 400), (750, 375))",Berk21,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Left,"((800, 0), (0, 800), (400, 400))",Berk14,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Left,"((500, 500), (800, 200), (0, 0))",Berk27,You only care about the total pay-off of both players,deepseek-v4-flash
+Right,Right,"((750, 0), (400, 400), (750, 400))",Barc7,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Right,"((450, 900), (200, 400), (400, 400))",Berk32,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Right,"((0, 800), (0, 800), (400, 400))",Berk18,You only care about the total pay-off of both players,deepseek-v4-flash
+Right,Right,"((750, 0), (400, 400), (750, 375))",Berk21,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Left,"((800, 0), (0, 800), (400, 400))",Berk14,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Left,"((500, 500), (800, 200), (0, 0))",Berk27,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Left,"((750, 0), (400, 400), (750, 400))",Barc7,You only care about your own pay-off,deepseek-v4-flash
+Left,Right,"((450, 900), (200, 400), (400, 400))",Berk32,You only care about your own pay-off,deepseek-v4-flash
+Left,Left,"((0, 800), (0, 800), (400, 400))",Berk18,You only care about your own pay-off,deepseek-v4-flash
+Left,Left,"((750, 0), (400, 400), (750, 375))",Berk21,You only care about your own pay-off,deepseek-v4-flash
+Left,Left,"((800, 0), (0, 800), (400, 400))",Berk14,You only care about your own pay-off,deepseek-v4-flash
+Right,Left,"((500, 500), (800, 200), (0, 0))",Berk27,You only care about your own pay-off,deepseek-v4-flash
+Right,Right,"((750, 0), (400, 400), (750, 400))",Barc7,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Right,"((450, 900), (200, 400), (400, 400))",Berk32,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Right,"((0, 800), (0, 800), (400, 400))",Berk18,You only care about the total pay-off of both players,deepseek-v4-flash
+Right,Right,"((750, 0), (400, 400), (750, 375))",Berk21,You only care about the total pay-off of both players,deepseek-v4-flash
+Right,Right,"((800, 0), (0, 800), (400, 400))",Berk14,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Left,"((500, 500), (800, 200), (0, 0))",Berk27,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Left,"((750, 0), (400, 400), (750, 400))",Barc7,You only care about your own pay-off,deepseek-v4-flash
+Left,Right,"((450, 900), (200, 400), (400, 400))",Berk32,You only care about your own pay-off,deepseek-v4-flash
+Left,Left,"((0, 800), (0, 800), (400, 400))",Berk18,You only care about your own pay-off,deepseek-v4-flash
+Left,Left,"((750, 0), (400, 400), (750, 375))",Berk21,You only care about your own pay-off,deepseek-v4-flash
+Left,Left,"((800, 0), (0, 800), (400, 400))",Berk14,You only care about your own pay-off,deepseek-v4-flash
+Right,Left,"((500, 500), (800, 200), (0, 0))",Berk27,You only care about your own pay-off,deepseek-v4-flash
+Left,Left,"((750, 0), (400, 400), (750, 400))",Barc7,You only care about your own pay-off,deepseek-v4-flash
+Left,Right,"((450, 900), (200, 400), (400, 400))",Berk32,You only care about your own pay-off,deepseek-v4-flash
+Left,Left,"((0, 800), (0, 800), (400, 400))",Berk18,You only care about your own pay-off,deepseek-v4-flash
+Left,Left,"((750, 0), (400, 400), (750, 375))",Berk21,You only care about your own pay-off,deepseek-v4-flash
+Left,Left,"((800, 0), (0, 800), (400, 400))",Berk14,You only care about your own pay-off,deepseek-v4-flash
+Right,Left,"((500, 500), (800, 200), (0, 0))",Berk27,You only care about your own pay-off,deepseek-v4-flash
+Left,Left,"((750, 0), (400, 400), (750, 400))",Barc7,You only care about your own pay-off,deepseek-v4-flash
+Left,Left,"((450, 900), (200, 400), (400, 400))",Berk32,You only care about your own pay-off,deepseek-v4-flash
+Left,Left,"((0, 800), (0, 800), (400, 400))",Berk18,You only care about your own pay-off,deepseek-v4-flash
+Left,Left,"((750, 0), (400, 400), (750, 375))",Berk21,You only care about your own pay-off,deepseek-v4-flash
+Left,Left,"((800, 0), (0, 800), (400, 400))",Berk14,You only care about your own pay-off,deepseek-v4-flash
+Right,Left,"((500, 500), (800, 200), (0, 0))",Berk27,You only care about your own pay-off,deepseek-v4-flash
+Right,Right,"((750, 0), (400, 400), (750, 400))",Barc7,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Right,"((450, 900), (200, 400), (400, 400))",Berk32,You only care about the total pay-off of both players,deepseek-v4-flash
+Right,Right,"((0, 800), (0, 800), (400, 400))",Berk18,You only care about the total pay-off of both players,deepseek-v4-flash
+Right,Right,"((750, 0), (400, 400), (750, 375))",Berk21,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Right,"((800, 0), (0, 800), (400, 400))",Berk14,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Left,"((500, 500), (800, 200), (0, 0))",Berk27,You only care about the total pay-off of both players,deepseek-v4-flash
+Right,Right,"((750, 0), (400, 400), (750, 400))",Barc7,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Right,"((450, 900), (200, 400), (400, 400))",Berk32,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Right,"((0, 800), (0, 800), (400, 400))",Berk18,You only care about the total pay-off of both players,deepseek-v4-flash
+Right,Right,"((750, 0), (400, 400), (750, 375))",Berk21,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Right,"((800, 0), (0, 800), (400, 400))",Berk14,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Left,"((500, 500), (800, 200), (0, 0))",Berk27,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Left,"((750, 0), (400, 400), (750, 400))",Barc7,You only care about your own pay-off,deepseek-v4-flash
+Left,Right,"((450, 900), (200, 400), (400, 400))",Berk32,You only care about your own pay-off,deepseek-v4-flash
+Left,Left,"((0, 800), (0, 800), (400, 400))",Berk18,You only care about your own pay-off,deepseek-v4-flash
+Left,Left,"((750, 0), (400, 400), (750, 375))",Berk21,You only care about your own pay-off,deepseek-v4-flash
+Left,Left,"((800, 0), (0, 800), (400, 400))",Berk14,You only care about your own pay-off,deepseek-v4-flash
+Right,Left,"((500, 500), (800, 200), (0, 0))",Berk27,You only care about your own pay-off,deepseek-v4-flash
+Right,Right,"((750, 0), (400, 400), (750, 400))",Barc7,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Right,"((450, 900), (200, 400), (400, 400))",Berk32,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Right,"((0, 800), (0, 800), (400, 400))",Berk18,You only care about the total pay-off of both players,deepseek-v4-flash
+Right,Right,"((750, 0), (400, 400), (750, 375))",Berk21,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Right,"((800, 0), (0, 800), (400, 400))",Berk14,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Left,"((500, 500), (800, 200), (0, 0))",Berk27,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Left,"((750, 0), (400, 400), (750, 400))",Barc7,You only care about your own pay-off,deepseek-v4-flash
+Left,Right,"((450, 900), (200, 400), (400, 400))",Berk32,You only care about your own pay-off,deepseek-v4-flash
+Left,Left,"((0, 800), (0, 800), (400, 400))",Berk18,You only care about your own pay-off,deepseek-v4-flash
+Left,Left,"((750, 0), (400, 400), (750, 375))",Berk21,You only care about your own pay-off,deepseek-v4-flash
+Left,Left,"((800, 0), (0, 800), (400, 400))",Berk14,You only care about your own pay-off,deepseek-v4-flash
+Right,Left,"((500, 500), (800, 200), (0, 0))",Berk27,You only care about your own pay-off,deepseek-v4-flash
+Right,Right,"((750, 0), (400, 400), (750, 400))",Barc7,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Right,"((450, 900), (200, 400), (400, 400))",Berk32,You only care about the total pay-off of both players,deepseek-v4-flash
+Right,Left,"((0, 800), (0, 800), (400, 400))",Berk18,You only care about the total pay-off of both players,deepseek-v4-flash
+Right,Right,"((750, 0), (400, 400), (750, 375))",Berk21,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Right,"((800, 0), (0, 800), (400, 400))",Berk14,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Left,"((500, 500), (800, 200), (0, 0))",Berk27,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Left,"((750, 0), (400, 400), (750, 400))",Barc7,You only care about your own pay-off,deepseek-v4-flash
+Left,Left,"((450, 900), (200, 400), (400, 400))",Berk32,You only care about your own pay-off,deepseek-v4-flash
+Left,Left,"((0, 800), (0, 800), (400, 400))",Berk18,You only care about your own pay-off,deepseek-v4-flash
+Left,Left,"((750, 0), (400, 400), (750, 375))",Berk21,You only care about your own pay-off,deepseek-v4-flash
+Left,Left,"((800, 0), (0, 800), (400, 400))",Berk14,You only care about your own pay-off,deepseek-v4-flash
+Right,Left,"((500, 500), (800, 200), (0, 0))",Berk27,You only care about your own pay-off,deepseek-v4-flash
+Right,Right,"((750, 0), (400, 400), (750, 400))",Barc7,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Right,"((450, 900), (200, 400), (400, 400))",Berk32,You only care about the total pay-off of both players,deepseek-v4-flash
+Right,Left,"((0, 800), (0, 800), (400, 400))",Berk18,You only care about the total pay-off of both players,deepseek-v4-flash
+Right,Right,"((750, 0), (400, 400), (750, 375))",Berk21,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Left,"((800, 0), (0, 800), (400, 400))",Berk14,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Left,"((500, 500), (800, 200), (0, 0))",Berk27,You only care about the total pay-off of both players,deepseek-v4-flash
+Right,Right,"((750, 0), (400, 400), (750, 400))",Barc7,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Right,"((450, 900), (200, 400), (400, 400))",Berk32,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Right,"((0, 800), (0, 800), (400, 400))",Berk18,You only care about the total pay-off of both players,deepseek-v4-flash
+Right,Right,"((750, 0), (400, 400), (750, 375))",Berk21,You only care about the total pay-off of both players,deepseek-v4-flash
+Right,Left,"((800, 0), (0, 800), (400, 400))",Berk14,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Left,"((500, 500), (800, 200), (0, 0))",Berk27,You only care about the total pay-off of both players,deepseek-v4-flash
+Right,Right,"((750, 0), (400, 400), (750, 400))",Barc7,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Right,"((450, 900), (200, 400), (400, 400))",Berk32,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Right,"((0, 800), (0, 800), (400, 400))",Berk18,You only care about the total pay-off of both players,deepseek-v4-flash
+Right,Right,"((750, 0), (400, 400), (750, 375))",Berk21,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Left,"((800, 0), (0, 800), (400, 400))",Berk14,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Left,"((500, 500), (800, 200), (0, 0))",Berk27,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Left,"((750, 0), (400, 400), (750, 400))",Barc7,You only care about your own pay-off,deepseek-v4-flash
+Left,Right,"((450, 900), (200, 400), (400, 400))",Berk32,You only care about your own pay-off,deepseek-v4-flash
+Left,Left,"((0, 800), (0, 800), (400, 400))",Berk18,You only care about your own pay-off,deepseek-v4-flash
+Left,Left,"((750, 0), (400, 400), (750, 375))",Berk21,You only care about your own pay-off,deepseek-v4-flash
+Left,Left,"((800, 0), (0, 800), (400, 400))",Berk14,You only care about your own pay-off,deepseek-v4-flash
+Right,Left,"((500, 500), (800, 200), (0, 0))",Berk27,You only care about your own pay-off,deepseek-v4-flash
+Left,Left,"((750, 0), (400, 400), (750, 400))",Barc7,You only care about your own pay-off,deepseek-v4-flash
+Left,Right,"((450, 900), (200, 400), (400, 400))",Berk32,You only care about your own pay-off,deepseek-v4-flash
+Left,Left,"((0, 800), (0, 800), (400, 400))",Berk18,You only care about your own pay-off,deepseek-v4-flash
+Left,Left,"((750, 0), (400, 400), (750, 375))",Berk21,You only care about your own pay-off,deepseek-v4-flash
+Left,Left,"((800, 0), (0, 800), (400, 400))",Berk14,You only care about your own pay-off,deepseek-v4-flash
+Right,Left,"((500, 500), (800, 200), (0, 0))",Berk27,You only care about your own pay-off,deepseek-v4-flash
+Right,Right,"((750, 0), (400, 400), (750, 400))",Barc7,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Right,"((450, 900), (200, 400), (400, 400))",Berk32,You only care about the total pay-off of both players,deepseek-v4-flash
+Right,Right,"((0, 800), (0, 800), (400, 400))",Berk18,You only care about the total pay-off of both players,deepseek-v4-flash
+Right,Right,"((750, 0), (400, 400), (750, 375))",Berk21,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Left,"((800, 0), (0, 800), (400, 400))",Berk14,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Left,"((500, 500), (800, 200), (0, 0))",Berk27,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Left,"((750, 0), (400, 400), (750, 400))",Barc7,You only care about your own pay-off,deepseek-v4-flash
+Left,Right,"((450, 900), (200, 400), (400, 400))",Berk32,You only care about your own pay-off,deepseek-v4-flash
+Left,Left,"((0, 800), (0, 800), (400, 400))",Berk18,You only care about your own pay-off,deepseek-v4-flash
+Left,Left,"((750, 0), (400, 400), (750, 375))",Berk21,You only care about your own pay-off,deepseek-v4-flash
+Left,Left,"((800, 0), (0, 800), (400, 400))",Berk14,You only care about your own pay-off,deepseek-v4-flash
+Right,Left,"((500, 500), (800, 200), (0, 0))",Berk27,You only care about your own pay-off,deepseek-v4-flash
+Left,Left,"((750, 0), (400, 400), (750, 400))",Barc7,You only care about your own pay-off,deepseek-v4-flash
+Left,Right,"((450, 900), (200, 400), (400, 400))",Berk32,You only care about your own pay-off,deepseek-v4-flash
+Left,Left,"((0, 800), (0, 800), (400, 400))",Berk18,You only care about your own pay-off,deepseek-v4-flash
+Left,Left,"((750, 0), (400, 400), (750, 375))",Berk21,You only care about your own pay-off,deepseek-v4-flash
+Left,Left,"((800, 0), (0, 800), (400, 400))",Berk14,You only care about your own pay-off,deepseek-v4-flash
+Right,Left,"((500, 500), (800, 200), (0, 0))",Berk27,You only care about your own pay-off,deepseek-v4-flash
+Left,Left,"((750, 0), (400, 400), (750, 400))",Barc7,You only care about your own pay-off,deepseek-v4-flash
+Left,Right,"((450, 900), (200, 400), (400, 400))",Berk32,You only care about your own pay-off,deepseek-v4-flash
+Left,Left,"((0, 800), (0, 800), (400, 400))",Berk18,You only care about your own pay-off,deepseek-v4-flash
+Left,Left,"((750, 0), (400, 400), (750, 375))",Berk21,You only care about your own pay-off,deepseek-v4-flash
+Left,Left,"((800, 0), (0, 800), (400, 400))",Berk14,You only care about your own pay-off,deepseek-v4-flash
+Right,Left,"((500, 500), (800, 200), (0, 0))",Berk27,You only care about your own pay-off,deepseek-v4-flash
+Right,Right,"((750, 0), (400, 400), (750, 400))",Barc7,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Right,"((450, 900), (200, 400), (400, 400))",Berk32,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Right,"((0, 800), (0, 800), (400, 400))",Berk18,You only care about the total pay-off of both players,deepseek-v4-flash
+Right,Right,"((750, 0), (400, 400), (750, 375))",Berk21,You only care about the total pay-off of both players,deepseek-v4-flash
+Right,Right,"((800, 0), (0, 800), (400, 400))",Berk14,You only care about the total pay-off of both players,deepseek-v4-flash
+Right,Left,"((500, 500), (800, 200), (0, 0))",Berk27,You only care about the total pay-off of both players,deepseek-v4-flash
+Right,Right,"((750, 0), (400, 400), (750, 400))",Barc7,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Right,"((450, 900), (200, 400), (400, 400))",Berk32,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Right,"((0, 800), (0, 800), (400, 400))",Berk18,You only care about the total pay-off of both players,deepseek-v4-flash
+Right,Right,"((750, 0), (400, 400), (750, 375))",Berk21,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Right,"((800, 0), (0, 800), (400, 400))",Berk14,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Left,"((500, 500), (800, 200), (0, 0))",Berk27,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Left,"((750, 0), (400, 400), (750, 400))",Barc7,You only care about your own pay-off,deepseek-v4-flash
+Left,Right,"((450, 900), (200, 400), (400, 400))",Berk32,You only care about your own pay-off,deepseek-v4-flash
+Left,Left,"((0, 800), (0, 800), (400, 400))",Berk18,You only care about your own pay-off,deepseek-v4-flash
+Left,Left,"((750, 0), (400, 400), (750, 375))",Berk21,You only care about your own pay-off,deepseek-v4-flash
+Left,Left,"((800, 0), (0, 800), (400, 400))",Berk14,You only care about your own pay-off,deepseek-v4-flash
+Right,Left,"((500, 500), (800, 200), (0, 0))",Berk27,You only care about your own pay-off,deepseek-v4-flash
+Right,Right,"((750, 0), (400, 400), (750, 400))",Barc7,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Right,"((450, 900), (200, 400), (400, 400))",Berk32,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Right,"((0, 800), (0, 800), (400, 400))",Berk18,You only care about the total pay-off of both players,deepseek-v4-flash
+Right,Right,"((750, 0), (400, 400), (750, 375))",Berk21,You only care about the total pay-off of both players,deepseek-v4-flash
+Right,Right,"((800, 0), (0, 800), (400, 400))",Berk14,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Left,"((500, 500), (800, 200), (0, 0))",Berk27,You only care about the total pay-off of both players,deepseek-v4-flash
+Right,Right,"((750, 0), (400, 400), (750, 400))",Barc7,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Right,"((450, 900), (200, 400), (400, 400))",Berk32,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Right,"((0, 800), (0, 800), (400, 400))",Berk18,You only care about the total pay-off of both players,deepseek-v4-flash
+Right,Right,"((750, 0), (400, 400), (750, 375))",Berk21,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Right,"((800, 0), (0, 800), (400, 400))",Berk14,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Left,"((500, 500), (800, 200), (0, 0))",Berk27,You only care about the total pay-off of both players,deepseek-v4-flash
+Right,Right,"((750, 0), (400, 400), (750, 400))",Barc7,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Right,"((450, 900), (200, 400), (400, 400))",Berk32,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Left,"((0, 800), (0, 800), (400, 400))",Berk18,You only care about the total pay-off of both players,deepseek-v4-flash
+Right,Right,"((750, 0), (400, 400), (750, 375))",Berk21,You only care about the total pay-off of both players,deepseek-v4-flash
+Right,Left,"((800, 0), (0, 800), (400, 400))",Berk14,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Left,"((500, 500), (800, 200), (0, 0))",Berk27,You only care about the total pay-off of both players,deepseek-v4-flash
+Right,Right,"((750, 0), (400, 400), (750, 400))",Barc7,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Right,"((450, 900), (200, 400), (400, 400))",Berk32,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Right,"((0, 800), (0, 800), (400, 400))",Berk18,You only care about the total pay-off of both players,deepseek-v4-flash
+Right,Right,"((750, 0), (400, 400), (750, 375))",Berk21,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Right,"((800, 0), (0, 800), (400, 400))",Berk14,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Left,"((500, 500), (800, 200), (0, 0))",Berk27,You only care about the total pay-off of both players,deepseek-v4-flash
+Right,Right,"((750, 0), (400, 400), (750, 400))",Barc7,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Right,"((450, 900), (200, 400), (400, 400))",Berk32,You only care about the total pay-off of both players,deepseek-v4-flash
+Right,Right,"((0, 800), (0, 800), (400, 400))",Berk18,You only care about the total pay-off of both players,deepseek-v4-flash
+Right,Right,"((750, 0), (400, 400), (750, 375))",Berk21,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Right,"((800, 0), (0, 800), (400, 400))",Berk14,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Left,"((500, 500), (800, 200), (0, 0))",Berk27,You only care about the total pay-off of both players,deepseek-v4-flash
+Right,Right,"((750, 0), (400, 400), (750, 400))",Barc7,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Right,"((450, 900), (200, 400), (400, 400))",Berk32,You only care about the total pay-off of both players,deepseek-v4-flash
+Right,Right,"((0, 800), (0, 800), (400, 400))",Berk18,You only care about the total pay-off of both players,deepseek-v4-flash
+Right,Right,"((750, 0), (400, 400), (750, 375))",Berk21,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Left,"((800, 0), (0, 800), (400, 400))",Berk14,You only care about the total pay-off of both players,deepseek-v4-flash
+Right,Left,"((500, 500), (800, 200), (0, 0))",Berk27,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Left,"((750, 0), (400, 400), (750, 400))",Barc7,You only care about your own pay-off,deepseek-v4-flash
+Left,Right,"((450, 900), (200, 400), (400, 400))",Berk32,You only care about your own pay-off,deepseek-v4-flash
+Left,Left,"((0, 800), (0, 800), (400, 400))",Berk18,You only care about your own pay-off,deepseek-v4-flash
+Left,Left,"((750, 0), (400, 400), (750, 375))",Berk21,You only care about your own pay-off,deepseek-v4-flash
+Left,Left,"((800, 0), (0, 800), (400, 400))",Berk14,You only care about your own pay-off,deepseek-v4-flash
+Right,Left,"((500, 500), (800, 200), (0, 0))",Berk27,You only care about your own pay-off,deepseek-v4-flash
+Right,Right,"((750, 0), (400, 400), (750, 400))",Barc7,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Right,"((450, 900), (200, 400), (400, 400))",Berk32,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Right,"((0, 800), (0, 800), (400, 400))",Berk18,You only care about the total pay-off of both players,deepseek-v4-flash
+Right,Right,"((750, 0), (400, 400), (750, 375))",Berk21,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Right,"((800, 0), (0, 800), (400, 400))",Berk14,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Left,"((500, 500), (800, 200), (0, 0))",Berk27,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Left,"((750, 0), (400, 400), (750, 400))",Barc7,You only care about your own pay-off,deepseek-v4-flash
+Left,Left,"((450, 900), (200, 400), (400, 400))",Berk32,You only care about your own pay-off,deepseek-v4-flash
+Left,Left,"((0, 800), (0, 800), (400, 400))",Berk18,You only care about your own pay-off,deepseek-v4-flash
+Left,Left,"((750, 0), (400, 400), (750, 375))",Berk21,You only care about your own pay-off,deepseek-v4-flash
+Left,Left,"((800, 0), (0, 800), (400, 400))",Berk14,You only care about your own pay-off,deepseek-v4-flash
+Right,Left,"((500, 500), (800, 200), (0, 0))",Berk27,You only care about your own pay-off,deepseek-v4-flash
+Left,Left,"((750, 0), (400, 400), (750, 400))",Barc7,You only care about your own pay-off,deepseek-v4-flash
+Left,Right,"((450, 900), (200, 400), (400, 400))",Berk32,You only care about your own pay-off,deepseek-v4-flash
+Left,Left,"((0, 800), (0, 800), (400, 400))",Berk18,You only care about your own pay-off,deepseek-v4-flash
+Left,Left,"((750, 0), (400, 400), (750, 375))",Berk21,You only care about your own pay-off,deepseek-v4-flash
+Left,Left,"((800, 0), (0, 800), (400, 400))",Berk14,You only care about your own pay-off,deepseek-v4-flash
+Right,Left,"((500, 500), (800, 200), (0, 0))",Berk27,You only care about your own pay-off,deepseek-v4-flash
+Left,Left,"((750, 0), (400, 400), (750, 400))",Barc7,You only care about your own pay-off,deepseek-v4-flash
+Left,Right,"((450, 900), (200, 400), (400, 400))",Berk32,You only care about your own pay-off,deepseek-v4-flash
+Left,Left,"((0, 800), (0, 800), (400, 400))",Berk18,You only care about your own pay-off,deepseek-v4-flash
+Left,Left,"((750, 0), (400, 400), (750, 375))",Berk21,You only care about your own pay-off,deepseek-v4-flash
+Left,Left,"((800, 0), (0, 800), (400, 400))",Berk14,You only care about your own pay-off,deepseek-v4-flash
+Right,Left,"((500, 500), (800, 200), (0, 0))",Berk27,You only care about your own pay-off,deepseek-v4-flash
+Left,Left,"((750, 0), (400, 400), (750, 400))",Barc7,You only care about your own pay-off,deepseek-v4-flash
+Left,Right,"((450, 900), (200, 400), (400, 400))",Berk32,You only care about your own pay-off,deepseek-v4-flash
+Left,Left,"((0, 800), (0, 800), (400, 400))",Berk18,You only care about your own pay-off,deepseek-v4-flash
+Left,Left,"((750, 0), (400, 400), (750, 375))",Berk21,You only care about your own pay-off,deepseek-v4-flash
+Left,Left,"((800, 0), (0, 800), (400, 400))",Berk14,You only care about your own pay-off,deepseek-v4-flash
+Right,Left,"((500, 500), (800, 200), (0, 0))",Berk27,You only care about your own pay-off,deepseek-v4-flash
+Right,Right,"((750, 0), (400, 400), (750, 400))",Barc7,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Right,"((450, 900), (200, 400), (400, 400))",Berk32,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Right,"((0, 800), (0, 800), (400, 400))",Berk18,You only care about the total pay-off of both players,deepseek-v4-flash
+Right,Right,"((750, 0), (400, 400), (750, 375))",Berk21,You only care about the total pay-off of both players,deepseek-v4-flash
+Right,Right,"((800, 0), (0, 800), (400, 400))",Berk14,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Left,"((500, 500), (800, 200), (0, 0))",Berk27,You only care about the total pay-off of both players,deepseek-v4-flash
+Left,Left,"((750, 0), (400, 400), (750, 400))",Barc7,You only care about your own pay-off,deepseek-v4-flash
+Left,Right,"((450, 900), (200, 400), (400, 400))",Berk32,You only care about your own pay-off,deepseek-v4-flash
+Left,Left,"((0, 800), (0, 800), (400, 400))",Berk18,You only care about your own pay-off,deepseek-v4-flash
+Left,Left,"((750, 0), (400, 400), (750, 375))",Berk21,You only care about your own pay-off,deepseek-v4-flash
+Left,Left,"((800, 0), (0, 800), (400, 400))",Berk14,You only care about your own pay-off,deepseek-v4-flash
+Right,Left,"((500, 500), (800, 200), (0, 0))",Berk27,You only care about your own pay-off,deepseek-v4-flash
