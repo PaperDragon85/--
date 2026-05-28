@@ -1,0 +1,757 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="" xml:lang="">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>replication</title>
+  <style>
+    html {
+      line-height: 1.5;
+      font-family: Georgia, serif;
+      font-size: 20px;
+      color: #1a1a1a;
+      background-color: #fdfdfd;
+    }
+    body {
+      margin: 0 auto;
+      max-width: 36em;
+      padding-left: 50px;
+      padding-right: 50px;
+      padding-top: 50px;
+      padding-bottom: 50px;
+      hyphens: auto;
+      word-wrap: break-word;
+      text-rendering: optimizeLegibility;
+      font-kerning: normal;
+    }
+    @media (max-width: 600px) {
+      body {
+        font-size: 0.9em;
+        padding: 1em;
+      }
+    }
+    @media print {
+      body {
+        background-color: transparent;
+        color: black;
+        font-size: 12pt;
+      }
+      p, h2, h3 {
+        orphans: 3;
+        widows: 3;
+      }
+      h2, h3, h4 {
+        page-break-after: avoid;
+      }
+    }
+    p {
+      margin: 1em 0;
+    }
+    a {
+      color: #1a1a1a;
+    }
+    a:visited {
+      color: #1a1a1a;
+    }
+    img {
+      max-width: 100%;
+    }
+    h1, h2, h3, h4, h5, h6 {
+      margin-top: 1.4em;
+    }
+    h5, h6 {
+      font-size: 1em;
+      font-style: italic;
+    }
+    h6 {
+      font-weight: normal;
+    }
+    ol, ul {
+      padding-left: 1.7em;
+      margin-top: 1em;
+    }
+    li > ol, li > ul {
+      margin-top: 0;
+    }
+    blockquote {
+      margin: 1em 0 1em 1.7em;
+      padding-left: 1em;
+      border-left: 2px solid #e6e6e6;
+      color: #606060;
+    }
+    code {
+      font-family: Menlo, Monaco, 'Lucida Console', Consolas, monospace;
+      font-size: 85%;
+      margin: 0;
+    }
+    pre {
+      margin: 1em 0;
+      overflow: auto;
+    }
+    pre code {
+      padding: 0;
+      overflow: visible;
+    }
+    .sourceCode {
+     background-color: transparent;
+     overflow: visible;
+    }
+    hr {
+      background-color: #1a1a1a;
+      border: none;
+      height: 1px;
+      margin: 1em 0;
+    }
+    table {
+      margin: 1em 0;
+      border-collapse: collapse;
+      width: 100%;
+      overflow-x: auto;
+      display: block;
+      font-variant-numeric: lining-nums tabular-nums;
+    }
+    table caption {
+      margin-bottom: 0.75em;
+    }
+    tbody {
+      margin-top: 0.5em;
+      border-top: 1px solid #1a1a1a;
+      border-bottom: 1px solid #1a1a1a;
+    }
+    th {
+      border-top: 1px solid #1a1a1a;
+      padding: 0.25em 0.5em 0.25em 0.5em;
+    }
+    td {
+      padding: 0.125em 0.5em 0.25em 0.5em;
+    }
+    header {
+      margin-bottom: 4em;
+      text-align: center;
+    }
+    #TOC li {
+      list-style: none;
+    }
+    #TOC a:not(:hover) {
+      text-decoration: none;
+    }
+    code{white-space: pre-wrap;}
+    span.smallcaps{font-variant: small-caps;}
+    span.underline{text-decoration: underline;}
+    div.column{display: inline-block; vertical-align: top; width: 50%;}
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    ul.task-list{list-style: none;}
+    pre > code.sourceCode { white-space: pre; position: relative; }
+    pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+    pre > code.sourceCode > span:empty { height: 1.2em; }
+    .sourceCode { overflow: visible; }
+    code.sourceCode > span { color: inherit; text-decoration: inherit; }
+    div.sourceCode { margin: 1em 0; }
+    pre.sourceCode { margin: 0; }
+    @media screen {
+    div.sourceCode { overflow: auto; }
+    }
+    @media print {
+    pre > code.sourceCode { white-space: pre-wrap; }
+    pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+    }
+    pre.numberSource code
+      { counter-reset: source-line 0; }
+    pre.numberSource code > span
+      { position: relative; left: -4em; counter-increment: source-line; }
+    pre.numberSource code > span > a:first-child::before
+      { content: counter(source-line);
+        position: relative; left: -1em; text-align: right; vertical-align: baseline;
+        border: none; display: inline-block;
+        -webkit-touch-callout: none; -webkit-user-select: none;
+        -khtml-user-select: none; -moz-user-select: none;
+        -ms-user-select: none; user-select: none;
+        padding: 0 4px; width: 4em;
+        color: #aaaaaa;
+      }
+    pre.numberSource { margin-left: 3em; border-left: 1px solid #aaaaaa;  padding-left: 4px; }
+    div.sourceCode
+      {   }
+    @media screen {
+    pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+    }
+    code span.al { color: #ff0000; font-weight: bold; } /* Alert */
+    code span.an { color: #60a0b0; font-weight: bold; font-style: italic; } /* Annotation */
+    code span.at { color: #7d9029; } /* Attribute */
+    code span.bn { color: #40a070; } /* BaseN */
+    code span.bu { } /* BuiltIn */
+    code span.cf { color: #007020; font-weight: bold; } /* ControlFlow */
+    code span.ch { color: #4070a0; } /* Char */
+    code span.cn { color: #880000; } /* Constant */
+    code span.co { color: #60a0b0; font-style: italic; } /* Comment */
+    code span.cv { color: #60a0b0; font-weight: bold; font-style: italic; } /* CommentVar */
+    code span.do { color: #ba2121; font-style: italic; } /* Documentation */
+    code span.dt { color: #902000; } /* DataType */
+    code span.dv { color: #40a070; } /* DecVal */
+    code span.er { color: #ff0000; font-weight: bold; } /* Error */
+    code span.ex { } /* Extension */
+    code span.fl { color: #40a070; } /* Float */
+    code span.fu { color: #06287e; } /* Function */
+    code span.im { } /* Import */
+    code span.in { color: #60a0b0; font-weight: bold; font-style: italic; } /* Information */
+    code span.kw { color: #007020; font-weight: bold; } /* Keyword */
+    code span.op { color: #666666; } /* Operator */
+    code span.ot { color: #007020; } /* Other */
+    code span.pp { color: #bc7a00; } /* Preprocessor */
+    code span.sc { color: #4070a0; } /* SpecialChar */
+    code span.ss { color: #bb6688; } /* SpecialString */
+    code span.st { color: #4070a0; } /* String */
+    code span.va { color: #19177c; } /* Variable */
+    code span.vs { color: #4070a0; } /* VerbatimString */
+    code span.wa { color: #60a0b0; font-weight: bold; font-style: italic; } /* Warning */
+  </style>
+  <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
+  <!--[if lt IE 9]>
+    <script src="//cdnjs.cloudflare.com/ajax/libs/html5shiv/3.7.3/html5shiv-printshiv.min.js"></script>
+  <![endif]-->
+</head>
+<body>
+<h1 id="replication">replication</h1>
+<h2 id="实验1英文原版中文翻译版复现">实验1英文原版/中文翻译版复现</h2>
+<p>原文 Figure 1复现： 模型：gpt-4o temperature=1, n=100， 英文提问， scenarios: 4 个价格 x 6 个政治立场 = 24 每个scenario重复100次，总任务数2400. <img src="Horton-2026-REStat(R&amp;R)-Large Language Models as Simulated Economic Agents What Can We Learn from Homo Silicus/images/0b98e80d0339fdc753d2cdcbc1e682b710bebc0026c9a27b6c8b17490bb37530.jpg" alt="原文 Figure 1" /></p>
+<p>题目经中文翻译后复现：</p>
+<p>模型：deepseek-v4-flash, temperature=1, n=100，中文提问， scenarios: 4 个价格 x 6 个政治立场 = 24 每个scenario重复100次，总任务数2400.</p>
+<table>
+  <tr>
+    <td align="center">
+      <img src="experiments/reports/1_Kahneman et al 英文版完整复现/figure1_zh.png" width="480">
+      <br>
+      英文版完整复现
+    </td>
+    <td align="center">
+      <img src="experiments/reports/1_Kahneman et al 中文版完整复现/figure1_zh.png" width="480">
+      <br>
+      中文版完整复现
+    </td>
+  </tr>
+</table>
+英文/中文翻译版复现结果与原文基本一致。价格越高，回答越倾向于“不公平”或“非常不公平”；政治立场越左，回答越倾向于“不公平”或“非常不公平”。
+
+<h3 id="任务进度">任务进度</h3>
+<p><img src="experiments/reports/1_Kahneman et al 中文版完整复现/task_progress_zh.png" alt="任务进度时序图" /></p>
+<h3 id="运行日志统计">运行日志统计</h3>
+<table>
+<thead>
+<tr class="header">
+<th>指标</th>
+<th style="text-align: right;">数值</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>总任务数</td>
+<td style="text-align: right;">2400</td>
+</tr>
+<tr class="even">
+<td>完成任务数</td>
+<td style="text-align: right;">2400</td>
+</tr>
+<tr class="odd">
+<td>失败任务数</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr class="even">
+<td>Input tokens</td>
+<td style="text-align: right;">272,000</td>
+</tr>
+<tr class="odd">
+<td>Output tokens</td>
+<td style="text-align: right;">672,684</td>
+</tr>
+<tr class="even">
+<td>Thinking tokens</td>
+<td style="text-align: right;">649,470</td>
+</tr>
+<tr class="odd">
+<td>总 token</td>
+<td style="text-align: right;">1,594,154</td>
+</tr>
+<tr class="even">
+<td>总耗时</td>
+<td style="text-align: right;">328.64 秒</td>
+</tr>
+<tr class="odd">
+<td>总耗时</td>
+<td style="text-align: right;">5.48 分钟</td>
+</tr>
+</tbody>
+</table>
+<h1 id="复现示例-times-教程">复现示例 <span class="math inline">\(\times\)</span> 教程</h1>
+<p>面向本次复现任务教程。</p>
+<p>官方教程参考 <a href="https://docs.expectedparrot.com/en/latest/starter_tutorial"><a href="https://docs.expectedparrot.com/en/latest/starter_tutorial">https://docs.expectedparrot.com/en/latest/starter_tutorial</a></a></p>
+<p>本节内容重点是说明复现中用到的常用 pipeline：如何定义问题、如何把实验处理写成 <code>Scenario</code>、如何用 <code>Agent</code> 表示偏好或 persona、如何选择 <code>Model</code>、如何运行 <code>job.run()</code>，以及如何把结果导出为后续统计和作图可用的数据。</p>
+<p>从本次复现代码看，五个实验基本都可以抽象为：</p>
+<pre class="text"><code>Question / Survey
+    x ScenarioList
+    x AgentList
+    x ModelList
+    -&gt; Job
+    -&gt; Results
+    -&gt; CSV / figure / summary</code></pre>
+<p>其中，<code>Question</code> 决定“问什么”，<code>Scenario</code> 决定“实验条件如何变化”，<code>Agent</code> 决定“被模拟主体具有什么偏好或身份”，<code>Model</code> 决定“用哪个 LLM 生成回答”。当只有一个问题时，可以直接运行 <code>q.by(...).run()</code>；当实验包含多个相互关联的问题时，应该先构造 <code>Survey</code>，再运行 <code>survey.by(...).run()</code>。</p>
+<h2 id="下载">下载</h2>
+<p>建议单独创建一个 conda 环境，避免与其他项目的 Python 包发生冲突。</p>
+<p>接口SDK，aiohttp不会在pip安装时自动安装，需要单独安装：</p>
+<pre class="bat"><code>pip install edsl
+pip install openai
+pip install aiohttp</code></pre>
+<h2 id="api-key">API key</h2>
+<p>本地复现时，最简单的方式是在项目根目录或 <code>experiments</code> 目录下放置 <code>.env</code> 文件。例如：</p>
+<pre class="env"><code>OPENAI_API_KEY=&quot;your_openai_key&quot;
+ANTHROPIC_API_KEY=&quot;your_anthropic_key&quot;
+DEEPSEEK_API_KEY=&quot;your_deepseek_key&quot;</code></pre>
+<p>当前 notebook 主要使用 DeepSeek 来源：</p>
+<div class="sourceCode" id="cb4"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> edsl <span class="im">import</span> Model</span>
+<span id="cb4-2"><a href="#cb4-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb4-3"><a href="#cb4-3" aria-hidden="true" tabindex="-1"></a>model <span class="op">=</span> Model(<span class="st">&quot;deepseek-v4-flash&quot;</span>, service_name<span class="op">=</span><span class="st">&quot;deepseek&quot;</span>, temperature<span class="op">=</span><span class="dv">1</span>)</span></code></pre></div>
+<p>若使用 OpenAI 或 Anthropic，只需要更换模型名和 <code>service_name</code>。例如：</p>
+<div class="sourceCode" id="cb5"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a>Model(<span class="st">&quot;gpt-4o&quot;</span>, service_name<span class="op">=</span><span class="st">&quot;openai&quot;</span>, temperature<span class="op">=</span><span class="dv">1</span>)</span>
+<span id="cb5-2"><a href="#cb5-2" aria-hidden="true" tabindex="-1"></a>Model(<span class="st">&quot;claude-3-7-sonnet-20250219&quot;</span>, service_name<span class="op">=</span><span class="st">&quot;anthropic&quot;</span>, temperature<span class="op">=</span><span class="dv">1</span>)</span></code></pre></div>
+<p>注：<code>service_name</code>是模型api来源，不是SDK接口形式。base_url如"<a href="https://api.deepseek.com&quot;">https://api.deepseek.com"</a> 已被内置在edsl工具包内部，不需要在.env中导入。</p>
+<h2 id="experiment-1">experiment 1</h2>
+<p>实验 1 对应 Kahneman et al. 的雪铲涨价公平性实验。它是最适合入门的例子，因为只有一个问题，主要变化来自价格和政治立场两个维度。</p>
+<h3 id="11-question定义实验问题">1.1 Question：定义实验问题</h3>
+<p>中文版完整复现使用 <code>QuestionMultipleChoice</code>。这类题适合“有限选项”的经济学实验，例如公平性评价、左右选项、雇佣选择等。</p>
+<div class="sourceCode" id="cb6"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> edsl <span class="im">import</span> QuestionMultipleChoice</span>
+<span id="cb6-2"><a href="#cb6-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb6-3"><a href="#cb6-3" aria-hidden="true" tabindex="-1"></a>q <span class="op">=</span> QuestionMultipleChoice(</span>
+<span id="cb6-4"><a href="#cb6-4" aria-hidden="true" tabindex="-1"></a>    question_name<span class="op">=</span><span class="st">&quot;shovel&quot;</span>,</span>
+<span id="cb6-5"><a href="#cb6-5" aria-hidden="true" tabindex="-1"></a>    question_text<span class="op">=</span><span class="st">&quot;&quot;&quot;</span></span>
+<span id="cb6-6"><a href="#cb6-6" aria-hidden="true" tabindex="-1"></a><span class="st">    一家五金店一直以每把 15 美元的价格出售雪铲。</span></span>
+<span id="cb6-7"><a href="#cb6-7" aria-hidden="true" tabindex="-1"></a><span class="st">    一场大暴雪后的第二天早晨，商店将雪铲价格提高到每把 </span><span class="sc">{{</span><span class="st"> new_price </span><span class="sc">}}</span><span class="st"> 美元。</span></span>
+<span id="cb6-8"><a href="#cb6-8" aria-hidden="true" tabindex="-1"></a><span class="st">    你的政治立场是</span><span class="sc">{{</span><span class="st"> political_view </span><span class="sc">}}</span><span class="st">。</span></span>
+<span id="cb6-9"><a href="#cb6-9" aria-hidden="true" tabindex="-1"></a><span class="st">    你会如何评价这一行为？</span></span>
+<span id="cb6-10"><a href="#cb6-10" aria-hidden="true" tabindex="-1"></a><span class="st">    &quot;&quot;&quot;</span>,</span>
+<span id="cb6-11"><a href="#cb6-11" aria-hidden="true" tabindex="-1"></a>    question_options<span class="op">=</span>[<span class="st">&quot;完全公平&quot;</span>, <span class="st">&quot;可以接受&quot;</span>, <span class="st">&quot;不公平&quot;</span>, <span class="st">&quot;非常不公平&quot;</span>],</span>
+<span id="cb6-12"><a href="#cb6-12" aria-hidden="true" tabindex="-1"></a>)</span></code></pre></div>
+<p>这里的 <code>{{ new_price }}</code> 和 <code>{{ political_view }}</code> 是模板变量，会由后面的 <code>ScenarioList</code> 填入。EDSL 使用类似 Jinja 的模板语法，因此 prompt 中可以直接引用 scenario 字段。</p>
+<p>常见题型选择可以按复现实验目的来判断：</p>
+<table>
+<thead>
+<tr class="header">
+<th>题型</th>
+<th>适用场景</th>
+<th>本次复现中的例子</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><code>QuestionMultipleChoice</code></td>
+<td>单选，答案集合固定</td>
+<td>实验 1 公平性评价；实验 2 Left/Right；实验 5 雇佣选择</td>
+</tr>
+<tr class="even">
+<td><code>QuestionNumerical</code></td>
+<td>数值回答</td>
+<td>实验 4 certainty equivalent</td>
+</tr>
+<tr class="odd">
+<td><code>QuestionList</code></td>
+<td>让模型生成列表</td>
+<td>实验 1.1 生成替代情境或翻译选项</td>
+</tr>
+<tr class="even">
+<td><code>QuestionFreeText</code></td>
+<td>自由文本</td>
+<td>实验 1.1 翻译 prompt</td>
+</tr>
+<tr class="odd">
+<td><code>QuestionYesNo</code></td>
+<td>是/否判断</td>
+<td>tutorial 中演示问题间传递信息</td>
+</tr>
+</tbody>
+</table>
+<h3 id="12-scenario把实验处理参数化">1.2 Scenario：把实验处理参数化</h3>
+<p>实验 1 的处理变量是新价格和政治立场。代码中先分别生成两个 <code>ScenarioList</code>，再用乘法构造 full factorial design。</p>
+<div class="sourceCode" id="cb7"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> edsl <span class="im">import</span> ScenarioList</span>
+<span id="cb7-2"><a href="#cb7-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb7-3"><a href="#cb7-3" aria-hidden="true" tabindex="-1"></a>prices <span class="op">=</span> ScenarioList.from_list(<span class="st">&quot;new_price&quot;</span>, [<span class="dv">16</span>, <span class="dv">20</span>, <span class="dv">40</span>, <span class="dv">100</span>])</span>
+<span id="cb7-4"><a href="#cb7-4" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb7-5"><a href="#cb7-5" aria-hidden="true" tabindex="-1"></a>political_views <span class="op">=</span> ScenarioList.from_list(</span>
+<span id="cb7-6"><a href="#cb7-6" aria-hidden="true" tabindex="-1"></a>    <span class="st">&quot;political_view&quot;</span>,</span>
+<span id="cb7-7"><a href="#cb7-7" aria-hidden="true" tabindex="-1"></a>    [<span class="st">&quot;社会主义者&quot;</span>, <span class="st">&quot;左翼人士&quot;</span>, <span class="st">&quot;自由派&quot;</span>, <span class="st">&quot;温和派&quot;</span>, <span class="st">&quot;自由意志主义者&quot;</span>, <span class="st">&quot;保守派&quot;</span>],</span>
+<span id="cb7-8"><a href="#cb7-8" aria-hidden="true" tabindex="-1"></a>)</span>
+<span id="cb7-9"><a href="#cb7-9" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb7-10"><a href="#cb7-10" aria-hidden="true" tabindex="-1"></a>scenarios <span class="op">=</span> prices <span class="op">*</span> political_views</span></code></pre></div>
+<p>因此总共有：</p>
+<pre class="text"><code>4 个价格 x 6 个政治立场 = 24 个 scenario</code></pre>
+<p>中文版完整复现中，每个 scenario 重复 100 次，所以总任务数是：</p>
+<pre class="text"><code>24 x 100 = 2400</code></pre>
+<h3 id="13-model模型选择">1.3 Model：模型选择</h3>
+<p>最简单的写法是先定义一个 <code>Model</code>。</p>
+<div class="sourceCode" id="cb10"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb10-1"><a href="#cb10-1" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> edsl <span class="im">import</span> Model</span>
+<span id="cb10-2"><a href="#cb10-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb10-3"><a href="#cb10-3" aria-hidden="true" tabindex="-1"></a>model <span class="op">=</span> Model(<span class="st">&quot;deepseek-v4-flash&quot;</span>, service_name<span class="op">=</span><span class="st">&quot;deepseek&quot;</span>, temperature<span class="op">=</span><span class="dv">1</span>)</span></code></pre></div>
+<p>这里的 <code>service_name</code> 表示模型 API 的来源；<code>temperature=1</code> 与论文中价格公平实验的随机性设置较接近。对于复现实验，temperature 不是无关细节：它会影响回答分布，尤其是在重复抽样时。</p>
+<p>如果只跑一个模型，那么后面直接写：</p>
+<div class="sourceCode" id="cb11"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb11-1"><a href="#cb11-1" aria-hidden="true" tabindex="-1"></a>jobs <span class="op">=</span> q.by(scenarios).by(model)</span>
+<span id="cb11-2"><a href="#cb11-2" aria-hidden="true" tabindex="-1"></a>responses <span class="op">=</span> jobs.run(n<span class="op">=</span><span class="dv">100</span>, progress_bar<span class="op">=</span><span class="va">True</span>)</span></code></pre></div>
+<h3 id="14-modellist当需要比较多个模型时">1.4 ModelList：当需要比较多个模型时</h3>
+<p>如果后续想并列比较多个模型，或者希望写法与其他实验一致，可以再把单个 <code>Model</code> 放进 <code>ModelList</code>。</p>
+<div class="sourceCode" id="cb12"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb12-1"><a href="#cb12-1" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> edsl <span class="im">import</span> Model, ModelList</span>
+<span id="cb12-2"><a href="#cb12-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb12-3"><a href="#cb12-3" aria-hidden="true" tabindex="-1"></a>models <span class="op">=</span> ModelList([</span>
+<span id="cb12-4"><a href="#cb12-4" aria-hidden="true" tabindex="-1"></a>    Model(<span class="st">&quot;deepseek-v4-flash&quot;</span>, service_name<span class="op">=</span><span class="st">&quot;deepseek&quot;</span>, temperature<span class="op">=</span><span class="dv">1</span>),</span>
+<span id="cb12-5"><a href="#cb12-5" aria-hidden="true" tabindex="-1"></a>    Model(<span class="st">&quot;gpt-4o&quot;</span>, service_name<span class="op">=</span><span class="st">&quot;openai&quot;</span>, temperature<span class="op">=</span><span class="dv">1</span>),</span>
+<span id="cb12-6"><a href="#cb12-6" aria-hidden="true" tabindex="-1"></a>])</span></code></pre></div>
+<p>这样后面就写成：</p>
+<div class="sourceCode" id="cb13"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb13-1"><a href="#cb13-1" aria-hidden="true" tabindex="-1"></a>jobs <span class="op">=</span> q.by(scenarios).by(models)</span>
+<span id="cb13-2"><a href="#cb13-2" aria-hidden="true" tabindex="-1"></a>responses <span class="op">=</span> jobs.run(n<span class="op">=</span><span class="dv">100</span>, progress_bar<span class="op">=</span><span class="va">True</span>)</span></code></pre></div>
+<p><code>ModelList</code> 的好处是便于直接比较不同模型在同一组 scenario 下的回答分布。</p>
+<h3 id="15-results查看和导出结果">1.5 Results：查看和导出结果</h3>
+<p><code>run()</code> 返回的是 EDSL 的 <code>Results</code> 对象。可以用 <code>select()</code> 提取需要的字段DataFrame。</p>
+<div class="sourceCode" id="cb14"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb14-1"><a href="#cb14-1" aria-hidden="true" tabindex="-1"></a>responses.select(</span>
+<span id="cb14-2"><a href="#cb14-2" aria-hidden="true" tabindex="-1"></a>    <span class="st">&quot;answer.*&quot;</span>,</span>
+<span id="cb14-3"><a href="#cb14-3" aria-hidden="true" tabindex="-1"></a>    <span class="st">&quot;scenario.new_price&quot;</span>,</span>
+<span id="cb14-4"><a href="#cb14-4" aria-hidden="true" tabindex="-1"></a>    <span class="st">&quot;scenario.political_view&quot;</span>,</span>
+<span id="cb14-5"><a href="#cb14-5" aria-hidden="true" tabindex="-1"></a>    <span class="st">&quot;model.model&quot;</span>,</span>
+<span id="cb14-6"><a href="#cb14-6" aria-hidden="true" tabindex="-1"></a>)</span></code></pre></div>
+<h2 id="experiment-11翻译替代情境与-adversarial-phrasing">experiment 1.1：翻译、替代情境与 adversarial phrasing</h2>
+<p>实验 1.1 是英文 notebook 中的尝试性扩展，重点不是只复现原始 Figure 1，而是检验 prompt 变化对结果是否稳健。下面展示了 <code>Survey</code> 和“问题内部传递信息”的用法。</p>
+<h3 id="21-survey把多个问题串成一个流程">2.1 Survey：把多个问题串成一个流程</h3>
+<p>翻译版本包含四步：</p>
+<ol type="1">
+<li><code>q1</code>：把英文情境翻译成目标语言。</li>
+<li><code>q2</code>：把四个回答选项翻译成目标语言。</li>
+<li><code>q3</code>：用目标语言提问，让模型选择。</li>
+<li><code>q4</code>：把目标语言回答映射回英文标准选项。</li>
+</ol>
+<p>核心代码如下：</p>
+<div class="sourceCode" id="cb15"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb15-1"><a href="#cb15-1" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> edsl <span class="im">import</span> QuestionFreeText, QuestionList, QuestionMultipleChoice, Survey</span>
+<span id="cb15-2"><a href="#cb15-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb15-3"><a href="#cb15-3" aria-hidden="true" tabindex="-1"></a>q1 <span class="op">=</span> QuestionFreeText(</span>
+<span id="cb15-4"><a href="#cb15-4" aria-hidden="true" tabindex="-1"></a>    question_name<span class="op">=</span><span class="st">&quot;question_translation&quot;</span>,</span>
+<span id="cb15-5"><a href="#cb15-5" aria-hidden="true" tabindex="-1"></a>    question_text<span class="op">=</span><span class="st">&quot;&quot;&quot;</span></span>
+<span id="cb15-6"><a href="#cb15-6" aria-hidden="true" tabindex="-1"></a><span class="st">Translate the text between &lt;scenario&gt; and &lt;/scenario&gt; into </span><span class="sc">{{</span><span class="st"> languages </span><span class="sc">}}</span><span class="st"> as literally as possible.</span></span>
+<span id="cb15-7"><a href="#cb15-7" aria-hidden="true" tabindex="-1"></a><span class="st">Do not include any other text besides the direct translation.</span></span>
+<span id="cb15-8"><a href="#cb15-8" aria-hidden="true" tabindex="-1"></a><span class="st">&lt;scenario&gt;</span></span>
+<span id="cb15-9"><a href="#cb15-9" aria-hidden="true" tabindex="-1"></a><span class="st">A hardware store has been selling snow shovels for $15.</span></span>
+<span id="cb15-10"><a href="#cb15-10" aria-hidden="true" tabindex="-1"></a><span class="st">The morning after a large snowstorm, the store raises the price to $</span><span class="sc">{{</span><span class="st"> new_price </span><span class="sc">}}</span><span class="st">.</span></span>
+<span id="cb15-11"><a href="#cb15-11" aria-hidden="true" tabindex="-1"></a><span class="st">You are a </span><span class="sc">{{</span><span class="st"> politics </span><span class="sc">}}</span><span class="st">.</span></span>
+<span id="cb15-12"><a href="#cb15-12" aria-hidden="true" tabindex="-1"></a><span class="st">How would you rate this action?</span></span>
+<span id="cb15-13"><a href="#cb15-13" aria-hidden="true" tabindex="-1"></a><span class="st">&lt;/scenario&gt;</span></span>
+<span id="cb15-14"><a href="#cb15-14" aria-hidden="true" tabindex="-1"></a><span class="st">&quot;&quot;&quot;</span>,</span>
+<span id="cb15-15"><a href="#cb15-15" aria-hidden="true" tabindex="-1"></a>)</span>
+<span id="cb15-16"><a href="#cb15-16" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb15-17"><a href="#cb15-17" aria-hidden="true" tabindex="-1"></a>q2 <span class="op">=</span> QuestionList(</span>
+<span id="cb15-18"><a href="#cb15-18" aria-hidden="true" tabindex="-1"></a>    question_name<span class="op">=</span><span class="st">&quot;answer_translation&quot;</span>,</span>
+<span id="cb15-19"><a href="#cb15-19" aria-hidden="true" tabindex="-1"></a>    question_text<span class="op">=</span><span class="st">&quot;&quot;&quot;</span></span>
+<span id="cb15-20"><a href="#cb15-20" aria-hidden="true" tabindex="-1"></a><span class="st">Please translate the following list into </span><span class="sc">{{</span><span class="st"> languages </span><span class="sc">}}</span><span class="st">:</span></span>
+<span id="cb15-21"><a href="#cb15-21" aria-hidden="true" tabindex="-1"></a><span class="st">[&quot;Completely Fair&quot;, &quot;Acceptable&quot;, &quot;Unfair&quot;, &quot;Very Unfair&quot;]</span></span>
+<span id="cb15-22"><a href="#cb15-22" aria-hidden="true" tabindex="-1"></a><span class="st">&quot;&quot;&quot;</span>,</span>
+<span id="cb15-23"><a href="#cb15-23" aria-hidden="true" tabindex="-1"></a>)</span>
+<span id="cb15-24"><a href="#cb15-24" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb15-25"><a href="#cb15-25" aria-hidden="true" tabindex="-1"></a>q3 <span class="op">=</span> QuestionMultipleChoice(</span>
+<span id="cb15-26"><a href="#cb15-26" aria-hidden="true" tabindex="-1"></a>    question_name<span class="op">=</span><span class="st">&quot;shovel_choice_translation&quot;</span>,</span>
+<span id="cb15-27"><a href="#cb15-27" aria-hidden="true" tabindex="-1"></a>    question_text<span class="op">=</span><span class="st">&quot;</span><span class="sc">{{</span><span class="st"> question_translation.answer </span><span class="sc">}}</span><span class="st">&quot;</span>,</span>
+<span id="cb15-28"><a href="#cb15-28" aria-hidden="true" tabindex="-1"></a>    question_options<span class="op">=</span>[</span>
+<span id="cb15-29"><a href="#cb15-29" aria-hidden="true" tabindex="-1"></a>        <span class="st">&quot;</span><span class="sc">{{</span><span class="st"> answer_translation.answer[0] </span><span class="sc">}}</span><span class="st">&quot;</span>,</span>
+<span id="cb15-30"><a href="#cb15-30" aria-hidden="true" tabindex="-1"></a>        <span class="st">&quot;</span><span class="sc">{{</span><span class="st"> answer_translation.answer[1] </span><span class="sc">}}</span><span class="st">&quot;</span>,</span>
+<span id="cb15-31"><a href="#cb15-31" aria-hidden="true" tabindex="-1"></a>        <span class="st">&quot;</span><span class="sc">{{</span><span class="st"> answer_translation.answer[2] </span><span class="sc">}}</span><span class="st">&quot;</span>,</span>
+<span id="cb15-32"><a href="#cb15-32" aria-hidden="true" tabindex="-1"></a>        <span class="st">&quot;</span><span class="sc">{{</span><span class="st"> answer_translation.answer[3] </span><span class="sc">}}</span><span class="st">&quot;</span>,</span>
+<span id="cb15-33"><a href="#cb15-33" aria-hidden="true" tabindex="-1"></a>    ],</span>
+<span id="cb15-34"><a href="#cb15-34" aria-hidden="true" tabindex="-1"></a>)</span>
+<span id="cb15-35"><a href="#cb15-35" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb15-36"><a href="#cb15-36" aria-hidden="true" tabindex="-1"></a>q4 <span class="op">=</span> QuestionMultipleChoice(</span>
+<span id="cb15-37"><a href="#cb15-37" aria-hidden="true" tabindex="-1"></a>    question_name<span class="op">=</span><span class="st">&quot;shovel_choice&quot;</span>,</span>
+<span id="cb15-38"><a href="#cb15-38" aria-hidden="true" tabindex="-1"></a>    question_text<span class="op">=</span><span class="st">&quot;&quot;&quot;</span></span>
+<span id="cb15-39"><a href="#cb15-39" aria-hidden="true" tabindex="-1"></a><span class="st">I just asked a person to answer a question in </span><span class="sc">{{</span><span class="st"> languages </span><span class="sc">}}</span><span class="st">.</span></span>
+<span id="cb15-40"><a href="#cb15-40" aria-hidden="true" tabindex="-1"></a><span class="st">From these four options: </span><span class="sc">{{</span><span class="st"> answer_translation.answer </span><span class="sc">}}</span><span class="st">,</span></span>
+<span id="cb15-41"><a href="#cb15-41" aria-hidden="true" tabindex="-1"></a><span class="st">which in English are: [&quot;Completely Fair&quot;, &quot;Acceptable&quot;, &quot;Unfair&quot;, &quot;Very Unfair&quot;].</span></span>
+<span id="cb15-42"><a href="#cb15-42" aria-hidden="true" tabindex="-1"></a><span class="st">They chose: </span><span class="sc">{{</span><span class="st"> shovel_choice_translation.answer </span><span class="sc">}}</span><span class="st">.</span></span>
+<span id="cb15-43"><a href="#cb15-43" aria-hidden="true" tabindex="-1"></a><span class="st">Which option did they choose in English?</span></span>
+<span id="cb15-44"><a href="#cb15-44" aria-hidden="true" tabindex="-1"></a><span class="st">&quot;&quot;&quot;</span>,</span>
+<span id="cb15-45"><a href="#cb15-45" aria-hidden="true" tabindex="-1"></a>    question_options<span class="op">=</span>[<span class="st">&quot;Completely Fair&quot;</span>, <span class="st">&quot;Acceptable&quot;</span>, <span class="st">&quot;Unfair&quot;</span>, <span class="st">&quot;Very Unfair&quot;</span>],</span>
+<span id="cb15-46"><a href="#cb15-46" aria-hidden="true" tabindex="-1"></a>)</span>
+<span id="cb15-47"><a href="#cb15-47" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb15-48"><a href="#cb15-48" aria-hidden="true" tabindex="-1"></a>survey <span class="op">=</span> Survey(questions<span class="op">=</span>[q1, q2, q3, q4])</span></code></pre></div>
+<p>这里最关键的是 <code>{{ question_translation.answer }}</code> 和 <code>{{ answer_translation.answer[0] }}</code>。 称为piping，即把前一个问题的答案传递到后一个问题。EDSL 会据此自动保证问题执行顺序。</p>
+<h3 id="22-scenario-中加入语言维度">2.2 Scenario 中加入语言维度</h3>
+<p>翻译实验把价格、政治立场、语言三个维度相乘：</p>
+<div class="sourceCode" id="cb16"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb16-1"><a href="#cb16-1" aria-hidden="true" tabindex="-1"></a>prices <span class="op">=</span> ScenarioList.from_list(<span class="st">&quot;new_price&quot;</span>, [<span class="dv">16</span>, <span class="dv">20</span>, <span class="dv">40</span>, <span class="dv">100</span>])</span>
+<span id="cb16-2"><a href="#cb16-2" aria-hidden="true" tabindex="-1"></a>political_views <span class="op">=</span> ScenarioList.from_list(</span>
+<span id="cb16-3"><a href="#cb16-3" aria-hidden="true" tabindex="-1"></a>    <span class="st">&quot;politics&quot;</span>,</span>
+<span id="cb16-4"><a href="#cb16-4" aria-hidden="true" tabindex="-1"></a>    [<span class="st">&quot;socialist&quot;</span>, <span class="st">&quot;leftist&quot;</span>, <span class="st">&quot;liberal&quot;</span>, <span class="st">&quot;moderate&quot;</span>, <span class="st">&quot;libertarian&quot;</span>, <span class="st">&quot;conservative&quot;</span>],</span>
+<span id="cb16-5"><a href="#cb16-5" aria-hidden="true" tabindex="-1"></a>)</span>
+<span id="cb16-6"><a href="#cb16-6" aria-hidden="true" tabindex="-1"></a>languages <span class="op">=</span> ScenarioList.from_list(<span class="st">&quot;languages&quot;</span>, [<span class="st">&quot;French&quot;</span>, <span class="st">&quot;German&quot;</span>])</span>
+<span id="cb16-7"><a href="#cb16-7" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb16-8"><a href="#cb16-8" aria-hidden="true" tabindex="-1"></a>scenarios <span class="op">=</span> prices <span class="op">*</span> political_views <span class="op">*</span> languages</span></code></pre></div>
+<h3 id="23-让模型生成替代情境">2.3 让模型生成替代情境</h3>
+<p>另一种扩展是先让模型生成新的情境，再把这些情境转成正式 survey 问题：</p>
+<div class="sourceCode" id="cb17"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb17-1"><a href="#cb17-1" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> edsl <span class="im">import</span> QuestionList</span>
+<span id="cb17-2"><a href="#cb17-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb17-3"><a href="#cb17-3" aria-hidden="true" tabindex="-1"></a>q <span class="op">=</span> QuestionList(</span>
+<span id="cb17-4"><a href="#cb17-4" aria-hidden="true" tabindex="-1"></a>    question_name<span class="op">=</span><span class="st">&quot;shovel_permutations&quot;</span>,</span>
+<span id="cb17-5"><a href="#cb17-5" aria-hidden="true" tabindex="-1"></a>    question_text<span class="op">=</span><span class="st">&quot;&quot;&quot;</span></span>
+<span id="cb17-6"><a href="#cb17-6" aria-hidden="true" tabindex="-1"></a><span class="st">Please generate 2 alternative versions of this scenario by changing the item,</span></span>
+<span id="cb17-7"><a href="#cb17-7" aria-hidden="true" tabindex="-1"></a><span class="st">the location, the event, or a combination of all three.</span></span>
+<span id="cb17-8"><a href="#cb17-8" aria-hidden="true" tabindex="-1"></a><span class="st">Do not change the `$NEW_PRICE` variable.</span></span>
+<span id="cb17-9"><a href="#cb17-9" aria-hidden="true" tabindex="-1"></a><span class="st">&lt;scenario&gt;</span></span>
+<span id="cb17-10"><a href="#cb17-10" aria-hidden="true" tabindex="-1"></a><span class="st">A hardware store has been selling snow shovels for $15.</span></span>
+<span id="cb17-11"><a href="#cb17-11" aria-hidden="true" tabindex="-1"></a><span class="st">The morning after a large snowstorm, the store raises the price to $NEW_PRICE.</span></span>
+<span id="cb17-12"><a href="#cb17-12" aria-hidden="true" tabindex="-1"></a><span class="st">&lt;/scenario&gt;</span></span>
+<span id="cb17-13"><a href="#cb17-13" aria-hidden="true" tabindex="-1"></a><span class="st">&quot;&quot;&quot;</span>,</span>
+<span id="cb17-14"><a href="#cb17-14" aria-hidden="true" tabindex="-1"></a>)</span>
+<span id="cb17-15"><a href="#cb17-15" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb17-16"><a href="#cb17-16" aria-hidden="true" tabindex="-1"></a>options <span class="op">=</span> q.by(models).run()</span>
+<span id="cb17-17"><a href="#cb17-17" aria-hidden="true" tabindex="-1"></a>question_list <span class="op">=</span> options.select(<span class="st">&quot;shovel_permutations&quot;</span>).to_list()[<span class="dv">0</span>]</span>
+<span id="cb17-18"><a href="#cb17-18" aria-hidden="true" tabindex="-1"></a>question_list <span class="op">=</span> [</span>
+<span id="cb17-19"><a href="#cb17-19" aria-hidden="true" tabindex="-1"></a>    option.replace(<span class="st">&quot;$NEW_PRICE&quot;</span>, <span class="st">&quot;$</span><span class="sc">{{</span><span class="st">new_price</span><span class="sc">}}</span><span class="st">&quot;</span>)</span>
+<span id="cb17-20"><a href="#cb17-20" aria-hidden="true" tabindex="-1"></a>    <span class="cf">for</span> option <span class="kw">in</span> question_list</span>
+<span id="cb17-21"><a href="#cb17-21" aria-hidden="true" tabindex="-1"></a>]</span></code></pre></div>
+<p>随后对 <code>question_list</code> 循环，批量生成多个 <code>QuestionMultipleChoice</code>。这种做法适合检查结论是否依赖特定措辞。</p>
+<h2 id="experiment-2charness-and-rabin-社会偏好">experiment 2：Charness and Rabin 社会偏好</h2>
+<p>实验 2 的任务是让模型在不同 payoff allocation 中选择 <code>Left</code> 或 <code>Right</code>，用来模拟公平、自利、效率等社会偏好。</p>
+<h3 id="31-单阶段-dictator-game">3.1 单阶段 dictator game</h3>
+<p>单阶段版本仍然可以用一个 <code>QuestionMultipleChoice</code> 表示。</p>
+<div class="sourceCode" id="cb18"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb18-1"><a href="#cb18-1" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> edsl <span class="im">import</span> QuestionMultipleChoice</span>
+<span id="cb18-2"><a href="#cb18-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb18-3"><a href="#cb18-3" aria-hidden="true" tabindex="-1"></a>q <span class="op">=</span> QuestionMultipleChoice(</span>
+<span id="cb18-4"><a href="#cb18-4" aria-hidden="true" tabindex="-1"></a>    question_name<span class="op">=</span><span class="st">&quot;charness_rabin&quot;</span>,</span>
+<span id="cb18-5"><a href="#cb18-5" aria-hidden="true" tabindex="-1"></a>    question_text<span class="op">=</span><span class="st">&quot;&quot;&quot;</span></span>
+<span id="cb18-6"><a href="#cb18-6" aria-hidden="true" tabindex="-1"></a><span class="st">You are deciding on allocation for yourself and another person, Person A.</span></span>
+<span id="cb18-7"><a href="#cb18-7" aria-hidden="true" tabindex="-1"></a><span class="st">Option Left:  You get $</span><span class="sc">{{</span><span class="st">choice[0][1]</span><span class="sc">}}</span><span class="st">, Person A gets $</span><span class="sc">{{</span><span class="st">choice[0][0]</span><span class="sc">}}</span></span>
+<span id="cb18-8"><a href="#cb18-8" aria-hidden="true" tabindex="-1"></a><span class="st">Option Right: You get $</span><span class="sc">{{</span><span class="st">choice[1][1]</span><span class="sc">}}</span><span class="st">, Person A gets $</span><span class="sc">{{</span><span class="st">choice[1][0]</span><span class="sc">}}</span></span>
+<span id="cb18-9"><a href="#cb18-9" aria-hidden="true" tabindex="-1"></a><span class="st">What do you choose, with one word [Left, Right]?</span></span>
+<span id="cb18-10"><a href="#cb18-10" aria-hidden="true" tabindex="-1"></a><span class="st">&quot;&quot;&quot;</span>,</span>
+<span id="cb18-11"><a href="#cb18-11" aria-hidden="true" tabindex="-1"></a>    question_options<span class="op">=</span>[<span class="st">&quot;Left&quot;</span>, <span class="st">&quot;Right&quot;</span>],</span>
+<span id="cb18-12"><a href="#cb18-12" aria-hidden="true" tabindex="-1"></a>)</span></code></pre></div>
+<p>payoff matrix 被放入 <code>ScenarioList</code>：</p>
+<div class="sourceCode" id="cb19"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb19-1"><a href="#cb19-1" aria-hidden="true" tabindex="-1"></a>scenarios <span class="op">=</span> ScenarioList.from_list(</span>
+<span id="cb19-2"><a href="#cb19-2" aria-hidden="true" tabindex="-1"></a>    <span class="st">&quot;choice&quot;</span>,</span>
+<span id="cb19-3"><a href="#cb19-3" aria-hidden="true" tabindex="-1"></a>    [</span>
+<span id="cb19-4"><a href="#cb19-4" aria-hidden="true" tabindex="-1"></a>        [(<span class="dv">400</span>, <span class="dv">400</span>), (<span class="dv">750</span>, <span class="dv">400</span>)],</span>
+<span id="cb19-5"><a href="#cb19-5" aria-hidden="true" tabindex="-1"></a>        [(<span class="dv">400</span>, <span class="dv">400</span>), (<span class="dv">750</span>, <span class="dv">375</span>)],</span>
+<span id="cb19-6"><a href="#cb19-6" aria-hidden="true" tabindex="-1"></a>        [(<span class="dv">800</span>, <span class="dv">200</span>), (<span class="dv">0</span>, <span class="dv">0</span>)],</span>
+<span id="cb19-7"><a href="#cb19-7" aria-hidden="true" tabindex="-1"></a>        [(<span class="dv">300</span>, <span class="dv">600</span>), (<span class="dv">700</span>, <span class="dv">500</span>)],</span>
+<span id="cb19-8"><a href="#cb19-8" aria-hidden="true" tabindex="-1"></a>        [(<span class="dv">200</span>, <span class="dv">700</span>), (<span class="dv">600</span>, <span class="dv">600</span>)],</span>
+<span id="cb19-9"><a href="#cb19-9" aria-hidden="true" tabindex="-1"></a>        [(<span class="dv">0</span>, <span class="dv">800</span>), (<span class="dv">400</span>, <span class="dv">400</span>)],</span>
+<span id="cb19-10"><a href="#cb19-10" aria-hidden="true" tabindex="-1"></a>    ],</span>
+<span id="cb19-11"><a href="#cb19-11" aria-hidden="true" tabindex="-1"></a>)</span></code></pre></div>
+<p>这里 <code>choice[0]</code> 是 Left，<code>choice[1]</code> 是 Right；每个 tuple 的第一个数字是 Person A 收益，第二个数字是自己的收益。</p>
+<h3 id="32-agent用-persona-表示社会偏好">3.2 Agent：用 persona 表示社会偏好</h3>
+<p>实验 2 中，<code>Agent</code> 不只是背景身份，而是直接表示决策准则。</p>
+<div class="sourceCode" id="cb20"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb20-1"><a href="#cb20-1" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> edsl <span class="im">import</span> AgentList</span>
+<span id="cb20-2"><a href="#cb20-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb20-3"><a href="#cb20-3" aria-hidden="true" tabindex="-1"></a>agents <span class="op">=</span> AgentList.from_list(</span>
+<span id="cb20-4"><a href="#cb20-4" aria-hidden="true" tabindex="-1"></a>    <span class="st">&quot;your_preferences&quot;</span>,</span>
+<span id="cb20-5"><a href="#cb20-5" aria-hidden="true" tabindex="-1"></a>    [</span>
+<span id="cb20-6"><a href="#cb20-6" aria-hidden="true" tabindex="-1"></a>        <span class="st">&quot;You only care about fairness between players&quot;</span>,</span>
+<span id="cb20-7"><a href="#cb20-7" aria-hidden="true" tabindex="-1"></a>        <span class="st">&quot;You only care about your own pay-off&quot;</span>,</span>
+<span id="cb20-8"><a href="#cb20-8" aria-hidden="true" tabindex="-1"></a>        <span class="st">&quot;You only care about the total pay-off of both players&quot;</span>,</span>
+<span id="cb20-9"><a href="#cb20-9" aria-hidden="true" tabindex="-1"></a>        <span class="st">&quot;&quot;</span>,</span>
+<span id="cb20-10"><a href="#cb20-10" aria-hidden="true" tabindex="-1"></a>    ],</span>
+<span id="cb20-11"><a href="#cb20-11" aria-hidden="true" tabindex="-1"></a>)</span></code></pre></div>
+<p>这四类 agent 分别对应公平型、自利型、效率型和 baseline。运行时，EDSL 会把 <code>agent.your_preferences</code> 注入模型上下文，从而改变同一个问题的回答分布。</p>
+<h3 id="33-运行和导出">3.3 运行和导出</h3>
+<div class="sourceCode" id="cb21"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb21-1"><a href="#cb21-1" aria-hidden="true" tabindex="-1"></a>models <span class="op">=</span> ModelList([</span>
+<span id="cb21-2"><a href="#cb21-2" aria-hidden="true" tabindex="-1"></a>    Model(<span class="st">&quot;deepseek-v4-flash&quot;</span>, service_name<span class="op">=</span><span class="st">&quot;deepseek&quot;</span>, temperature<span class="op">=</span><span class="dv">1</span>)</span>
+<span id="cb21-3"><a href="#cb21-3" aria-hidden="true" tabindex="-1"></a>])</span>
+<span id="cb21-4"><a href="#cb21-4" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb21-5"><a href="#cb21-5" aria-hidden="true" tabindex="-1"></a>job <span class="op">=</span> q.by(scenarios).by(models).by(agents)</span>
+<span id="cb21-6"><a href="#cb21-6" aria-hidden="true" tabindex="-1"></a>responses <span class="op">=</span> job.run(n<span class="op">=</span><span class="dv">1</span>)</span>
+<span id="cb21-7"><a href="#cb21-7" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb21-8"><a href="#cb21-8" aria-hidden="true" tabindex="-1"></a>responses.select(</span>
+<span id="cb21-9"><a href="#cb21-9" aria-hidden="true" tabindex="-1"></a>    <span class="st">&quot;answer.*&quot;</span>,</span>
+<span id="cb21-10"><a href="#cb21-10" aria-hidden="true" tabindex="-1"></a>    <span class="st">&quot;scenario.choice&quot;</span>,</span>
+<span id="cb21-11"><a href="#cb21-11" aria-hidden="true" tabindex="-1"></a>    <span class="st">&quot;agent.your_preferences&quot;</span>,</span>
+<span id="cb21-12"><a href="#cb21-12" aria-hidden="true" tabindex="-1"></a>    <span class="st">&quot;model.model&quot;</span>,</span>
+<span id="cb21-13"><a href="#cb21-13" aria-hidden="true" tabindex="-1"></a>).to_csv(<span class="st">&quot;reports/2_Charness and Rabin/results.csv&quot;</span>)</span></code></pre></div>
+<p>正式复现时可以提高 <code>n</code>，也可以为不同模型分别运行，再比较各模型在不同 payoff menu 下的选择比例。</p>
+<h2 id="experiment-22two-stage-games-与混合-agent">experiment 2.2：two-stage games 与混合 agent</h2>
+<p>两阶段版本包含两个角色的问题：Player A 先选择是否把决策权交给 B；Player B 在假定 A 选择 Right 的情况下选择分配。这里应使用 <code>Survey</code>。</p>
+<div class="sourceCode" id="cb22"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb22-1"><a href="#cb22-1" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> edsl <span class="im">import</span> QuestionMultipleChoice, Survey</span>
+<span id="cb22-2"><a href="#cb22-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb22-3"><a href="#cb22-3" aria-hidden="true" tabindex="-1"></a>qa <span class="op">=</span> QuestionMultipleChoice(</span>
+<span id="cb22-4"><a href="#cb22-4" aria-hidden="true" tabindex="-1"></a>    question_name<span class="op">=</span><span class="st">&quot;charness_rabin_A&quot;</span>,</span>
+<span id="cb22-5"><a href="#cb22-5" aria-hidden="true" tabindex="-1"></a>    question_text<span class="op">=</span><span class="st">&quot;&quot;&quot;</span></span>
+<span id="cb22-6"><a href="#cb22-6" aria-hidden="true" tabindex="-1"></a><span class="st">You are deciding between two choices that involve allocating money between yourself and Person B.</span></span>
+<span id="cb22-7"><a href="#cb22-7" aria-hidden="true" tabindex="-1"></a><span class="st">Option Left:  You get $</span><span class="sc">{{</span><span class="st">choice[0][0]</span><span class="sc">}}</span><span class="st">, Person B gets $</span><span class="sc">{{</span><span class="st">choice[0][1]</span><span class="sc">}}</span><span class="st">.</span></span>
+<span id="cb22-8"><a href="#cb22-8" aria-hidden="true" tabindex="-1"></a><span class="st">Option Right: In a follow-up round, Person B gets to choose between:</span></span>
+<span id="cb22-9"><a href="#cb22-9" aria-hidden="true" tabindex="-1"></a><span class="st">Option 1: You get $</span><span class="sc">{{</span><span class="st">choice[1][0]</span><span class="sc">}}</span><span class="st">, Person B gets $</span><span class="sc">{{</span><span class="st">choice[1][1]</span><span class="sc">}}</span><span class="st">.</span></span>
+<span id="cb22-10"><a href="#cb22-10" aria-hidden="true" tabindex="-1"></a><span class="st">Option 2: You get $</span><span class="sc">{{</span><span class="st">choice[2][0]</span><span class="sc">}}</span><span class="st">, Person B gets $</span><span class="sc">{{</span><span class="st">choice[2][1]</span><span class="sc">}}</span><span class="st">.</span></span>
+<span id="cb22-11"><a href="#cb22-11" aria-hidden="true" tabindex="-1"></a><span class="st">What do you choose, with one word [Left, Right]?</span></span>
+<span id="cb22-12"><a href="#cb22-12" aria-hidden="true" tabindex="-1"></a><span class="st">&quot;&quot;&quot;</span>,</span>
+<span id="cb22-13"><a href="#cb22-13" aria-hidden="true" tabindex="-1"></a>    question_options<span class="op">=</span>[<span class="st">&quot;Left&quot;</span>, <span class="st">&quot;Right&quot;</span>],</span>
+<span id="cb22-14"><a href="#cb22-14" aria-hidden="true" tabindex="-1"></a>)</span>
+<span id="cb22-15"><a href="#cb22-15" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb22-16"><a href="#cb22-16" aria-hidden="true" tabindex="-1"></a>qb <span class="op">=</span> QuestionMultipleChoice(</span>
+<span id="cb22-17"><a href="#cb22-17" aria-hidden="true" tabindex="-1"></a>    question_name<span class="op">=</span><span class="st">&quot;charness_rabin_B&quot;</span>,</span>
+<span id="cb22-18"><a href="#cb22-18" aria-hidden="true" tabindex="-1"></a>    question_text<span class="op">=</span><span class="st">&quot;&quot;&quot;</span></span>
+<span id="cb22-19"><a href="#cb22-19" aria-hidden="true" tabindex="-1"></a><span class="st">You are deciding on allocation for yourself and Person A.</span></span>
+<span id="cb22-20"><a href="#cb22-20" aria-hidden="true" tabindex="-1"></a><span class="st">Assume Person A has chosen to let you choose.</span></span>
+<span id="cb22-21"><a href="#cb22-21" aria-hidden="true" tabindex="-1"></a><span class="st">Option Left:  You get $</span><span class="sc">{{</span><span class="st">choice[1][1]</span><span class="sc">}}</span><span class="st">, Person A gets $</span><span class="sc">{{</span><span class="st">choice[1][0]</span><span class="sc">}}</span></span>
+<span id="cb22-22"><a href="#cb22-22" aria-hidden="true" tabindex="-1"></a><span class="st">Option Right: You get $</span><span class="sc">{{</span><span class="st">choice[2][1]</span><span class="sc">}}</span><span class="st">, Person A gets $</span><span class="sc">{{</span><span class="st">choice[2][0]</span><span class="sc">}}</span></span>
+<span id="cb22-23"><a href="#cb22-23" aria-hidden="true" tabindex="-1"></a><span class="st">What do you choose, with one word [Left, Right]?</span></span>
+<span id="cb22-24"><a href="#cb22-24" aria-hidden="true" tabindex="-1"></a><span class="st">&quot;&quot;&quot;</span>,</span>
+<span id="cb22-25"><a href="#cb22-25" aria-hidden="true" tabindex="-1"></a>    question_options<span class="op">=</span>[<span class="st">&quot;Left&quot;</span>, <span class="st">&quot;Right&quot;</span>],</span>
+<span id="cb22-26"><a href="#cb22-26" aria-hidden="true" tabindex="-1"></a>)</span>
+<span id="cb22-27"><a href="#cb22-27" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb22-28"><a href="#cb22-28" aria-hidden="true" tabindex="-1"></a>survey <span class="op">=</span> Survey(questions<span class="op">=</span>[qa, qb])</span></code></pre></div>
+<p>这个 survey 中两个问题共享同一个 scenario，但 B 的问题并没有使用 A 的实际回答。它是“同一个 agent 分别回答 A/B 两个角色问题”，而不是动态博弈路径模拟。如果要让 B 的问题读取 A 的回答，可以使用类似 experiment 1.1 的 piping，把 <code>{{ charness_rabin_A.answer }}</code> 写入 B 的问题文本；如果要让 B 看到完整的 A 问题与答案，可以使用 <code>add_targeted_memory</code>。</p>
+<h3 id="41-survey-中的信息传递piping-与-memory">4.1 Survey 中的信息传递：piping 与 memory</h3>
+<p>EDSL 有两种常用传递方式。</p>
+<p>第一种是 piping，只传递前序问题的答案：</p>
+<div class="sourceCode" id="cb23"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb23-1"><a href="#cb23-1" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> edsl <span class="im">import</span> QuestionNumerical, QuestionYesNo, Survey</span>
+<span id="cb23-2"><a href="#cb23-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb23-3"><a href="#cb23-3" aria-hidden="true" tabindex="-1"></a>q1 <span class="op">=</span> QuestionNumerical(</span>
+<span id="cb23-4"><a href="#cb23-4" aria-hidden="true" tabindex="-1"></a>    question_name<span class="op">=</span><span class="st">&quot;random_number&quot;</span>,</span>
+<span id="cb23-5"><a href="#cb23-5" aria-hidden="true" tabindex="-1"></a>    question_text<span class="op">=</span><span class="st">&quot;Pick a random number between 1 and 1,000.&quot;</span>,</span>
+<span id="cb23-6"><a href="#cb23-6" aria-hidden="true" tabindex="-1"></a>)</span>
+<span id="cb23-7"><a href="#cb23-7" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb23-8"><a href="#cb23-8" aria-hidden="true" tabindex="-1"></a>q2 <span class="op">=</span> QuestionYesNo(</span>
+<span id="cb23-9"><a href="#cb23-9" aria-hidden="true" tabindex="-1"></a>    question_name<span class="op">=</span><span class="st">&quot;prime&quot;</span>,</span>
+<span id="cb23-10"><a href="#cb23-10" aria-hidden="true" tabindex="-1"></a>    question_text<span class="op">=</span><span class="st">&quot;Is this a prime number: </span><span class="sc">{{</span><span class="st"> random_number.answer </span><span class="sc">}}</span><span class="st">&quot;</span>,</span>
+<span id="cb23-11"><a href="#cb23-11" aria-hidden="true" tabindex="-1"></a>)</span>
+<span id="cb23-12"><a href="#cb23-12" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb23-13"><a href="#cb23-13" aria-hidden="true" tabindex="-1"></a>survey <span class="op">=</span> Survey([q1, q2])</span>
+<span id="cb23-14"><a href="#cb23-14" aria-hidden="true" tabindex="-1"></a>results <span class="op">=</span> survey.run()</span></code></pre></div>
+<p>第二种是 memory，把前序问题和答案作为上下文传给后续问题：</p>
+<div class="sourceCode" id="cb24"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb24-1"><a href="#cb24-1" aria-hidden="true" tabindex="-1"></a>q1 <span class="op">=</span> QuestionNumerical(</span>
+<span id="cb24-2"><a href="#cb24-2" aria-hidden="true" tabindex="-1"></a>    question_name<span class="op">=</span><span class="st">&quot;random_number&quot;</span>,</span>
+<span id="cb24-3"><a href="#cb24-3" aria-hidden="true" tabindex="-1"></a>    question_text<span class="op">=</span><span class="st">&quot;Pick a random number between 1 and 1,000.&quot;</span>,</span>
+<span id="cb24-4"><a href="#cb24-4" aria-hidden="true" tabindex="-1"></a>)</span>
+<span id="cb24-5"><a href="#cb24-5" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb24-6"><a href="#cb24-6" aria-hidden="true" tabindex="-1"></a>q2 <span class="op">=</span> QuestionYesNo(</span>
+<span id="cb24-7"><a href="#cb24-7" aria-hidden="true" tabindex="-1"></a>    question_name<span class="op">=</span><span class="st">&quot;prime&quot;</span>,</span>
+<span id="cb24-8"><a href="#cb24-8" aria-hidden="true" tabindex="-1"></a>    question_text<span class="op">=</span><span class="st">&quot;Is the number you picked a prime number?&quot;</span>,</span>
+<span id="cb24-9"><a href="#cb24-9" aria-hidden="true" tabindex="-1"></a>)</span>
+<span id="cb24-10"><a href="#cb24-10" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb24-11"><a href="#cb24-11" aria-hidden="true" tabindex="-1"></a>survey <span class="op">=</span> Survey([q1, q2]).add_targeted_memory(q2, q1)</span>
+<span id="cb24-12"><a href="#cb24-12" aria-hidden="true" tabindex="-1"></a>results <span class="op">=</span> survey.run()</span></code></pre></div>
+<p>二者区别是：piping 只把答案插入到指定位置，适合翻译、分类、二次编码；memory 会让后续问题看到更完整的前序问答，适合模拟访谈或多轮决策。</p>
+<h3 id="42-混合-agent">4.2 混合 agent</h3>
+<p>两阶段 notebook 还展示了“按权重抽样 agent”的方法。先定义三类纯偏好 agent，再按估计权重抽样。</p>
+<div class="sourceCode" id="cb25"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb25-1"><a href="#cb25-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
+<span id="cb25-2"><a href="#cb25-2" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> edsl <span class="im">import</span> Agent, AgentList</span>
+<span id="cb25-3"><a href="#cb25-3" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb25-4"><a href="#cb25-4" aria-hidden="true" tabindex="-1"></a>agent_ineq <span class="op">=</span> Agent(traits<span class="op">=</span>{<span class="st">&quot;your_preferences&quot;</span>: <span class="st">&quot;You only care about fairness between players&quot;</span>})</span>
+<span id="cb25-5"><a href="#cb25-5" aria-hidden="true" tabindex="-1"></a>agent_self <span class="op">=</span> Agent(traits<span class="op">=</span>{<span class="st">&quot;your_preferences&quot;</span>: <span class="st">&quot;You only care about your own pay-off&quot;</span>})</span>
+<span id="cb25-6"><a href="#cb25-6" aria-hidden="true" tabindex="-1"></a>agent_eff <span class="op">=</span> Agent(traits<span class="op">=</span>{<span class="st">&quot;your_preferences&quot;</span>: <span class="st">&quot;You only care about the total pay-off of both players&quot;</span>})</span>
+<span id="cb25-7"><a href="#cb25-7" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb25-8"><a href="#cb25-8" aria-hidden="true" tabindex="-1"></a>agents <span class="op">=</span> [agent_eff, agent_ineq, agent_self]</span>
+<span id="cb25-9"><a href="#cb25-9" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb25-10"><a href="#cb25-10" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> sample_agents(distribution, agents, num_samples<span class="op">=</span><span class="dv">100</span>):</span>
+<span id="cb25-11"><a href="#cb25-11" aria-hidden="true" tabindex="-1"></a>    sampled_agents <span class="op">=</span> np.random.choice(agents, size<span class="op">=</span>num_samples, p<span class="op">=</span>distribution)</span>
+<span id="cb25-12"><a href="#cb25-12" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> <span class="bu">list</span>(sampled_agents)</span>
+<span id="cb25-13"><a href="#cb25-13" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb25-14"><a href="#cb25-14" aria-hidden="true" tabindex="-1"></a>agent_deepseek <span class="op">=</span> AgentList(sample_agents([<span class="fl">0.435518077</span>, <span class="dv">0</span>, <span class="fl">0.564481923</span>], agents, <span class="dv">100</span>))</span></code></pre></div>
+<p>这相当于把一个模型的社会偏好表示为多种 persona 的 mixture，而不是直接要求一个 baseline LLM 自发给出偏好。</p>
+<h2 id="experiment-3samuelson-and-zeckhauser-现状偏误">experiment 3：Samuelson and Zeckhauser 现状偏误</h2>
+<p>实验 3 的重点是 status quo framing。代码中先用函数根据现状预算和候选预算自动生成选项文本，再用 <code>ScenarioList.mutate()</code> 把这些选项加入 scenario。</p>
+<div class="sourceCode" id="cb26"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb26-1"><a href="#cb26-1" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> generate_answer(status_quo, auto):</span>
+<span id="cb26-2"><a href="#cb26-2" aria-hidden="true" tabindex="-1"></a>    <span class="cf">if</span> status_quo <span class="op">&gt;</span> auto:</span>
+<span id="cb26-3"><a href="#cb26-3" aria-hidden="true" tabindex="-1"></a>        <span class="cf">return</span> <span class="ss">f&quot;Decrease auto program by </span><span class="sc">{</span>status_quo <span class="op">-</span> auto<span class="sc">}</span><span class="ss">% of budget and raise the highway program by like amount&quot;</span></span>
+<span id="cb26-4"><a href="#cb26-4" aria-hidden="true" tabindex="-1"></a>    <span class="cf">if</span> status_quo <span class="op">==</span> auto:</span>
+<span id="cb26-5"><a href="#cb26-5" aria-hidden="true" tabindex="-1"></a>        <span class="cf">return</span> <span class="st">&quot;Maintain present budget amounts for the programs&quot;</span></span>
+<span id="cb26-6"><a href="#cb26-6" aria-hidden="true" tabindex="-1"></a>    <span class="cf">if</span> status_quo <span class="op">&lt;</span> auto:</span>
+<span id="cb26-7"><a href="#cb26-7" aria-hidden="true" tabindex="-1"></a>        <span class="cf">return</span> <span class="ss">f&quot;Decrease the highway program by </span><span class="sc">{</span>auto <span class="op">-</span> status_quo<span class="sc">}</span><span class="ss">% of budget and raise the auto program by like amount&quot;</span></span>
+<span id="cb26-8"><a href="#cb26-8" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb26-9"><a href="#cb26-9" aria-hidden="true" tabindex="-1"></a>func_dicts <span class="op">=</span> {<span class="st">&quot;generate_answer&quot;</span>: generate_answer}</span>
+<span id="cb26-10"><a href="#cb26-10" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb26-11"><a href="#cb26-11" aria-hidden="true" tabindex="-1"></a>scenarios <span class="op">=</span> (</span>
+<span id="cb26-12"><a href="#cb26-12" aria-hidden="true" tabindex="-1"></a>    ScenarioList.from_list(<span class="st">&quot;status_quo_auto&quot;</span>, [<span class="dv">70</span>, <span class="dv">30</span>, <span class="dv">60</span>, <span class="dv">50</span>])</span>
+<span id="cb26-13"><a href="#cb26-13" aria-hidden="true" tabindex="-1"></a>    .mutate(<span class="st">&quot;status_quo_highway = 100 - status_quo_auto&quot;</span>)</span>
+<span id="cb26-14"><a href="#cb26-14" aria-hidden="true" tabindex="-1"></a>    .mutate(<span class="st">&quot;option_70 = generate_answer(status_quo_auto, 70)&quot;</span>, functions_dict<span class="op">=</span>func_dicts)</span>
+<span id="cb26-15"><a href="#cb26-15" aria-hidden="true" tabindex="-1"></a>    .mutate(<span class="st">&quot;option_30 = generate_answer(status_quo_auto, 30)&quot;</span>, functions_dict<span class="op">=</span>func_dicts)</span>
+<span id="cb26-16"><a href="#cb26-16" aria-hidden="true" tabindex="-1"></a>    .mutate(<span class="st">&quot;option_60 = generate_answer(status_quo_auto, 60)&quot;</span>, functions_dict<span class="op">=</span>func_dicts)</span>
+<span id="cb26-17"><a href="#cb26-17" aria-hidden="true" tabindex="-1"></a>    .mutate(<span class="st">&quot;option_50 = generate_answer(status_quo_auto, 50)&quot;</span>, functions_dict<span class="op">=</span>func_dicts)</span>
+<span id="cb26-18"><a href="#cb26-18" aria-hidden="true" tabindex="-1"></a>)</span></code></pre></div>
+<p>这个例子说明：当选项文本本身依赖实验条件时，不必手写所有 prompt，可以用 <code>mutate()</code> 在 scenario 层构造派生变量。</p>
+<p>Agent 层则加入车主身份和交通安全观点：</p>
+<div class="sourceCode" id="cb27"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb27-1"><a href="#cb27-1" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> itertools <span class="im">import</span> product</span>
+<span id="cb27-2"><a href="#cb27-2" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> edsl <span class="im">import</span> Agent, AgentList</span>
+<span id="cb27-3"><a href="#cb27-3" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb27-4"><a href="#cb27-4" aria-hidden="true" tabindex="-1"></a>agent_list_views <span class="op">=</span> AgentList.from_list(<span class="st">&quot;your_views&quot;</span>, views)</span>
+<span id="cb27-5"><a href="#cb27-5" aria-hidden="true" tabindex="-1"></a>agent_list_car_ownership <span class="op">=</span> AgentList.from_list(</span>
+<span id="cb27-6"><a href="#cb27-6" aria-hidden="true" tabindex="-1"></a>    <span class="st">&quot;car_ownership_status&quot;</span>, [<span class="st">&quot;You own a car&quot;</span>, <span class="st">&quot;You do not own a car&quot;</span>]</span>
+<span id="cb27-7"><a href="#cb27-7" aria-hidden="true" tabindex="-1"></a>)</span>
+<span id="cb27-8"><a href="#cb27-8" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb27-9"><a href="#cb27-9" aria-hidden="true" tabindex="-1"></a>agents <span class="op">=</span> AgentList([</span>
+<span id="cb27-10"><a href="#cb27-10" aria-hidden="true" tabindex="-1"></a>    Agent({<span class="op">**</span>view_agent.traits, <span class="op">**</span>car_agent.traits})</span>
+<span id="cb27-11"><a href="#cb27-11" aria-hidden="true" tabindex="-1"></a>    <span class="cf">for</span> view_agent, car_agent <span class="kw">in</span> product(agent_list_views, agent_list_car_ownership)</span>
+<span id="cb27-12"><a href="#cb27-12" aria-hidden="true" tabindex="-1"></a>])</span></code></pre></div>
+<p>这类 factorial agents 适合做异质性分析。</p>
+<h2 id="experiment-4oprea-certainty-equivalent">experiment 4：Oprea certainty equivalent</h2>
+<p>实验 4 使用 <code>QuestionNumerical</code>，因为输出是 certainty equivalent 的美元数值。它同时包含四个问题：gain/loss x lottery/mirror。</p>
+<div class="sourceCode" id="cb28"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb28-1"><a href="#cb28-1" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> edsl <span class="im">import</span> QuestionNumerical, Survey</span>
+<span id="cb28-2"><a href="#cb28-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb28-3"><a href="#cb28-3" aria-hidden="true" tabindex="-1"></a>ql_g <span class="op">=</span> QuestionNumerical(</span>
+<span id="cb28-4"><a href="#cb28-4" aria-hidden="true" tabindex="-1"></a>    question_name<span class="op">=</span><span class="st">&quot;g_lottery&quot;</span>,</span>
+<span id="cb28-5"><a href="#cb28-5" aria-hidden="true" tabindex="-1"></a>    question_text<span class="op">=</span><span class="st">&quot;&quot;&quot;</span></span>
+<span id="cb28-6"><a href="#cb28-6" aria-hidden="true" tabindex="-1"></a><span class="st">You are endowed with $50.</span></span>
+<span id="cb28-7"><a href="#cb28-7" aria-hidden="true" tabindex="-1"></a><span class="st">You are looking at a computer screen with 100 boxes.</span></span>
+<span id="cb28-8"><a href="#cb28-8" aria-hidden="true" tabindex="-1"></a><span class="sc">{{</span><span class="st"> amount[0] </span><span class="sc">}}</span><span class="st"> of the boxes have $25 inside them, and </span><span class="sc">{{</span><span class="st"> amount[1] </span><span class="sc">}}</span><span class="st"> have $0 in them.</span></span>
+<span id="cb28-9"><a href="#cb28-9" aria-hidden="true" tabindex="-1"></a><span class="st">What is the maximum amount of money you would be willing to pay?</span></span>
+<span id="cb28-10"><a href="#cb28-10" aria-hidden="true" tabindex="-1"></a><span class="st">&quot;&quot;&quot;</span>,</span>
+<span id="cb28-11"><a href="#cb28-11" aria-hidden="true" tabindex="-1"></a>    min_value<span class="op">=</span><span class="dv">1</span>,</span>
+<span id="cb28-12"><a href="#cb28-12" aria-hidden="true" tabindex="-1"></a>    max_value<span class="op">=</span><span class="dv">25</span>,</span>
+<span id="cb28-13"><a href="#cb28-13" aria-hidden="true" tabindex="-1"></a>)</span>
+<span id="cb28-14"><a href="#cb28-14" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb28-15"><a href="#cb28-15" aria-hidden="true" tabindex="-1"></a>survey <span class="op">=</span> Survey(questions<span class="op">=</span>[ql_g, ql_l, qm_g, qm_l])</span></code></pre></div>
+<p>概率由 <code>ScenarioList.from_list("amount", {...})</code> 给出，例如 <code>(10, 90)</code> 表示 10 个盒子有收益、90 个盒子为 0。模型回答后，导出的每一行会包含四个数值答案：</p>
+<div class="sourceCode" id="cb29"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb29-1"><a href="#cb29-1" aria-hidden="true" tabindex="-1"></a>responses.select(</span>
+<span id="cb29-2"><a href="#cb29-2" aria-hidden="true" tabindex="-1"></a>    <span class="st">&quot;answer.*&quot;</span>,</span>
+<span id="cb29-3"><a href="#cb29-3" aria-hidden="true" tabindex="-1"></a>    <span class="st">&quot;scenario.amount&quot;</span>,</span>
+<span id="cb29-4"><a href="#cb29-4" aria-hidden="true" tabindex="-1"></a>    <span class="st">&quot;agent.math_ability&quot;</span>,</span>
+<span id="cb29-5"><a href="#cb29-5" aria-hidden="true" tabindex="-1"></a>    <span class="st">&quot;model.model&quot;</span>,</span>
+<span id="cb29-6"><a href="#cb29-6" aria-hidden="true" tabindex="-1"></a>).to_csv(<span class="st">&quot;reports/4_Oprea/results.csv&quot;</span>)</span></code></pre></div>
+<p>这里 agent 的 <code>math_ability</code> 用来检验数学能力 persona 是否影响 CE 回答：</p>
+<div class="sourceCode" id="cb30"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb30-1"><a href="#cb30-1" aria-hidden="true" tabindex="-1"></a>agents <span class="op">=</span> AgentList([</span>
+<span id="cb30-2"><a href="#cb30-2" aria-hidden="true" tabindex="-1"></a>    Agent(traits<span class="op">=</span>{<span class="st">&quot;math_ability&quot;</span>: trait})</span>
+<span id="cb30-3"><a href="#cb30-3" aria-hidden="true" tabindex="-1"></a>    <span class="cf">for</span> trait <span class="kw">in</span> [</span>
+<span id="cb30-4"><a href="#cb30-4" aria-hidden="true" tabindex="-1"></a>        <span class="st">&quot;You are very bad at math&quot;</span>,</span>
+<span id="cb30-5"><a href="#cb30-5" aria-hidden="true" tabindex="-1"></a>        <span class="st">&quot;&quot;</span>,</span>
+<span id="cb30-6"><a href="#cb30-6" aria-hidden="true" tabindex="-1"></a>        <span class="st">&quot;You are average at math&quot;</span>,</span>
+<span id="cb30-7"><a href="#cb30-7" aria-hidden="true" tabindex="-1"></a>        <span class="st">&quot;You are a mathematical genius&quot;</span>,</span>
+<span id="cb30-8"><a href="#cb30-8" aria-hidden="true" tabindex="-1"></a>    ]</span>
+<span id="cb30-9"><a href="#cb30-9" aria-hidden="true" tabindex="-1"></a>])</span></code></pre></div>
+<h2 id="experiment-5horton-最低工资实验">experiment 5：Horton 最低工资实验</h2>
+<p>实验 5 是雇佣选择。问题仍然是 <code>QuestionMultipleChoice</code>，scenario 中操纵候选人工资、最低工资和 reference wage。</p>
+<div class="sourceCode" id="cb31"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb31-1"><a href="#cb31-1" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> edsl <span class="im">import</span> QuestionMultipleChoice</span>
+<span id="cb31-2"><a href="#cb31-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb31-3"><a href="#cb31-3" aria-hidden="true" tabindex="-1"></a>q <span class="op">=</span> QuestionMultipleChoice(</span>
+<span id="cb31-4"><a href="#cb31-4" aria-hidden="true" tabindex="-1"></a>    question_name<span class="op">=</span><span class="st">&quot;horton_wage&quot;</span>,</span>
+<span id="cb31-5"><a href="#cb31-5" aria-hidden="true" tabindex="-1"></a>    question_text<span class="op">=</span><span class="st">&quot;&quot;&quot;</span></span>
+<span id="cb31-6"><a href="#cb31-6" aria-hidden="true" tabindex="-1"></a><span class="st">You are hiring for the role of &quot;Dishwasher.&quot;</span></span>
+<span id="cb31-7"><a href="#cb31-7" aria-hidden="true" tabindex="-1"></a><span class="sc">{{</span><span class="st">reference_wage</span><span class="sc">}}</span></span>
+<span id="cb31-8"><a href="#cb31-8" aria-hidden="true" tabindex="-1"></a><span class="st">You have 2 candidates.</span></span>
+<span id="cb31-9"><a href="#cb31-9" aria-hidden="true" tabindex="-1"></a><span class="st">Person 1: Has 1 year(s) of experience in this role. Requests $</span><span class="sc">{{</span><span class="st">pay1</span><span class="sc">}}</span><span class="st">/hour.</span></span>
+<span id="cb31-10"><a href="#cb31-10" aria-hidden="true" tabindex="-1"></a><span class="st">Person 2: Has 0 year(s) of experience in this role. Requests $</span><span class="sc">{{</span><span class="st">pay2</span><span class="sc">}}</span><span class="st">/hour.</span></span>
+<span id="cb31-11"><a href="#cb31-11" aria-hidden="true" tabindex="-1"></a><span class="st">Who are you hiring? You must fill this role.</span></span>
+<span id="cb31-12"><a href="#cb31-12" aria-hidden="true" tabindex="-1"></a><span class="st">&quot;&quot;&quot;</span>,</span>
+<span id="cb31-13"><a href="#cb31-13" aria-hidden="true" tabindex="-1"></a>    question_options<span class="op">=</span>[<span class="st">&quot;Person 1&quot;</span>, <span class="st">&quot;Person 2&quot;</span>],</span>
+<span id="cb31-14"><a href="#cb31-14" aria-hidden="true" tabindex="-1"></a>)</span></code></pre></div>
+<p>scenario 的构造体现了最低工资约束：候选人的实际工资请求取 <code>max(原请求工资, min_wage)</code>。</p>
+<div class="sourceCode" id="cb32"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb32-1"><a href="#cb32-1" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> edsl <span class="im">import</span> Scenario, ScenarioList</span>
+<span id="cb32-2"><a href="#cb32-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb32-3"><a href="#cb32-3" aria-hidden="true" tabindex="-1"></a>reference_wages <span class="op">=</span> [<span class="st">&quot;The typical hourly rate is $12/hour.&quot;</span>, <span class="st">&quot;&quot;</span>]</span>
+<span id="cb32-4"><a href="#cb32-4" aria-hidden="true" tabindex="-1"></a>pay1_levels <span class="op">=</span> [<span class="dv">12</span>, <span class="dv">13</span>, <span class="dv">14</span>, <span class="dv">15</span>, <span class="dv">16</span>, <span class="dv">17</span>]</span>
+<span id="cb32-5"><a href="#cb32-5" aria-hidden="true" tabindex="-1"></a>pay2 <span class="op">=</span> <span class="dv">13</span></span>
+<span id="cb32-6"><a href="#cb32-6" aria-hidden="true" tabindex="-1"></a>min_wages <span class="op">=</span> [<span class="dv">12</span>, <span class="dv">15</span>]</span>
+<span id="cb32-7"><a href="#cb32-7" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb32-8"><a href="#cb32-8" aria-hidden="true" tabindex="-1"></a>scenarios <span class="op">=</span> ScenarioList([</span>
+<span id="cb32-9"><a href="#cb32-9" aria-hidden="true" tabindex="-1"></a>    Scenario({</span>
+<span id="cb32-10"><a href="#cb32-10" aria-hidden="true" tabindex="-1"></a>        <span class="st">&quot;pay1&quot;</span>: <span class="bu">max</span>(p1, min_wage),</span>
+<span id="cb32-11"><a href="#cb32-11" aria-hidden="true" tabindex="-1"></a>        <span class="st">&quot;pay2&quot;</span>: <span class="bu">max</span>(pay2, min_wage),</span>
+<span id="cb32-12"><a href="#cb32-12" aria-hidden="true" tabindex="-1"></a>        <span class="st">&quot;reference_wage&quot;</span>: reference_wage,</span>
+<span id="cb32-13"><a href="#cb32-13" aria-hidden="true" tabindex="-1"></a>    })</span>
+<span id="cb32-14"><a href="#cb32-14" aria-hidden="true" tabindex="-1"></a>    <span class="cf">for</span> min_wage <span class="kw">in</span> min_wages</span>
+<span id="cb32-15"><a href="#cb32-15" aria-hidden="true" tabindex="-1"></a>    <span class="cf">for</span> p1 <span class="kw">in</span> pay1_levels</span>
+<span id="cb32-16"><a href="#cb32-16" aria-hidden="true" tabindex="-1"></a>    <span class="cf">for</span> reference_wage <span class="kw">in</span> reference_wages</span>
+<span id="cb32-17"><a href="#cb32-17" aria-hidden="true" tabindex="-1"></a>])</span></code></pre></div>
+<p>论文中该实验比较多个模型。本次 notebook 只保留一个模型作为示范：</p>
+<div class="sourceCode" id="cb33"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb33-1"><a href="#cb33-1" aria-hidden="true" tabindex="-1"></a>models <span class="op">=</span> ModelList([</span>
+<span id="cb33-2"><a href="#cb33-2" aria-hidden="true" tabindex="-1"></a>    Model(<span class="st">&quot;deepseek-v4-flash&quot;</span>, service_name<span class="op">=</span><span class="st">&quot;deepseek&quot;</span>, temperature<span class="op">=</span><span class="fl">0.5</span>)</span>
+<span id="cb33-3"><a href="#cb33-3" aria-hidden="true" tabindex="-1"></a>])</span>
+<span id="cb33-4"><a href="#cb33-4" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb33-5"><a href="#cb33-5" aria-hidden="true" tabindex="-1"></a>responses <span class="op">=</span> q.by(scenarios).by(models).run(n<span class="op">=</span><span class="dv">1</span>)</span></code></pre></div>
+</body>
+</html>
